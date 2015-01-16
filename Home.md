@@ -11,6 +11,6 @@ You will also find articles addressing various aspects of developing SDN applica
 * [What is MD-SAL and why should I care?](https://github.com/BRCDcomm/BVC/wiki/What-is-MD-SAL-and-why-should-I-care%3F)
 * The Yin of YANG
 * Sample applications please: Hello world, Hello device, Hello flows, Hello network
-* Back off, I'm getting 'test'y
+* Back off, I'm getting a bit Test-y
 
 
