@@ -1,4 +1,4 @@
-###What is MD-SAL and why should I care?
+### What is MD-SAL and why should I care?
 
 You have stumbled into the page(s) relating to all things MD-SAL. In this page we will dive into:
 * The background of MD-SAL
@@ -8,11 +8,11 @@ You have stumbled into the page(s) relating to all things MD-SAL. In this page w
 
 So let's dig in.
 
-### The Background of MD-SAL
+#### The Background of MD-SAL
 
-### The Reason for MD-SAL
+#### The Reason for MD-SAL
 
-### The mechanics of MD-SAL
+#### The mechanics of MD-SAL
 
-### MD-SAL in Action
+#### MD-SAL in Action
 
