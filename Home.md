@@ -1,3 +1,7 @@
 ### Welcome to the BVC wiki!
 
-Here you will find helpful information regarding the BVC controller, specifically regarding writing SDN applications that exercise the functionality of the BVC controller. 
+Welcome to a repository of helpful information regarding the BVC controller, and more specifically, regarding writing SDN applications that exercise the functionality of the BVC controller.
+
+#### What you will find here
+
+This wiki will 
