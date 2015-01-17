@@ -9,10 +9,18 @@ Welcome to a repository of helpful information regarding the BVC controller, and
 The following links will be helpful in getting started with SDN application development on the BVC controller:
 
 ##### BVC Controller Software Downloads
-| Topic | Link |
+| Code | Link |
 | --- | --- |
-| BVC Controller Code | [bvc-1.1.1.zip](login.brocade.com) |
-| BVC Controller Dependencies | [bvc-dependencies-1.1.1.zip](login.brocade.com) |
+| Brocade Vyatta Controller Code | [bvc-1.1.1.zip](login.brocade.com) |
+| Brocade Vyatta Controller Dependencies | [bvc-dependencies-1.1.1.zip](login.brocade.com) |
+
+##### BVC Controller Documentation
+| Document | Link |
+| --- | --- |
+| Brocade Vyatta Controller Quick Start Guide | [bvc-1.1.1-quick-start-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-quick-start-guide.pdf) |
+| Brocade Vyatta Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
+| Brocade Vyatta Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
+
 
 This wiki will provide you with links to useful information, such as information about the BVC controller itself, the BVC controller code, and articles or wikis about Opendaylight-based controller topics.
 
