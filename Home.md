@@ -9,12 +9,18 @@ Welcome to a repository of helpful information regarding the BVC controller, and
 The following links will be helpful in getting started with SDN application development on the BVC controller:
 
 ##### BVC Controller Software Downloads
+
+> **Note:** You will need to log into your MyBrocade account in order to download the code for your free trial.
+
 | Code | Link |
 | --- | --- |
 | Brocade Vyatta Controller Code | [bvc-1.1.1.zip](login.brocade.com) |
 | Brocade Vyatta Controller Dependencies | [bvc-dependencies-1.1.1.zip](login.brocade.com) |
 
 ##### BVC Controller Documentation
+
+> **Note:** After clicking on any of the following links, select "View Raw" to download the PDF document to your system.
+
 | Document | Link |
 | --- | --- |
 | Brocade Vyatta Controller Quick Start Guide | [bvc-1.1.1-quick-start-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-quick-start-guide.pdf) |
