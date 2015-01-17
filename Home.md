@@ -4,8 +4,9 @@ Welcome to a repository of helpful information regarding the BVC controller, and
 * Links to important source of information for BVC code, documentation, and developing SDN applications using OpenDaylight
 * Wiki pages with information about various SDN application development topics, such as SDN application design, understanding MD-SAL, understanding YANG, and creating and debugging your application.
 
+---
 #### Important Links
-
+---
 The following links will be helpful in getting started with SDN application development on the BVC controller:
 
 ##### BVC Controller Software Downloads
@@ -26,6 +27,18 @@ The following links will be helpful in getting started with SDN application deve
 | Brocade Vyatta Controller Quick Start Guide | [bvc-1.1.1-quick-start-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-quick-start-guide.pdf) |
 | Brocade Vyatta Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
 | Brocade Vyatta Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
+
+##### Helpful Opendaylight Wiki Pages
+
+As you know, the BVC controller is based upon OpenDaylight, and applications which are written for ODL will run on BVC as well. Consequently, information regarding developing SDN applications on ODL is relevant for developing applications on BVC as well. Exploring the ODL wiki pages is somewhat hit and miss regarding finding good pages. Below we list some relatively recent pages which have been made available within the ODL wiki
+
+> **Note:** These ODL tutorials should be used for reference and information-gathering; certain aspects such as controller packaging have been made simpler with BVC, and thus may differ somewhat.
+
+| ODL Development Topic | ODL Wiki Link |
+| --- | --- |
+| Tutorials Home | [Starting a project](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
+| Chapter 0 | [Karaf and POMs](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch0) |
+| Chapter 1 | [Provider](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch1) |
 
 
 This wiki will provide you with links to useful information, such as information about the BVC controller itself, the BVC controller code, and articles or wikis about Opendaylight-based controller topics.
