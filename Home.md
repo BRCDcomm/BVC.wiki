@@ -46,7 +46,7 @@ As you know, the BVC controller is based upon OpenDaylight, and applications whi
 | Chapter 6 | [Putting it all together](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch6) |
 
 ---
-#### Articles
+#### Useful Articles on Writing SDN Applications
 ---
 
 In this Wiki you will also find articles addressing various aspects of developing SDN applications for the BVC controller. Below are some pages you may be interested in:
