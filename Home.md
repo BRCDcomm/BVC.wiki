@@ -42,8 +42,7 @@ As you know, the BVC controller is based upon OpenDaylight, and applications whi
 | Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
 | Toaster Tutorial | [A different tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
 | MD-SAL FAQ | [Frequently asked questions regarding MD-SAL](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:FAQ) |
-| Chapter 5 | [RPC: Remote Procedure Calls](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch5) |
-| Chapter 6 | [Putting it all together](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch6) |
+| Karaf Step-by-Step | [Tutorial on using to use Karaf with ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch5) |
 
 ---
 #### Useful Articles on Writing SDN Applications
