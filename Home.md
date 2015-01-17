@@ -8,7 +8,11 @@ Welcome to a repository of helpful information regarding the BVC controller, and
 
 The following links will be helpful in getting started with SDN application development on the BVC controller:
 
-
+##### BVC Controller Software Downloads
+| Topic | Link |
+| --- | --- |
+| BVC Controller Code | [bvc-1.1.1.zip](login.brocade.com) |
+| BVC Controller Dependencies | [bvc-dependencies-1.1.1.zip](login.brocade.com) |
 
 This wiki will provide you with links to useful information, such as information about the BVC controller itself, the BVC controller code, and articles or wikis about Opendaylight-based controller topics.
 
