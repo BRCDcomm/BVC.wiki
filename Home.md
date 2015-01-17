@@ -1,10 +1,16 @@
 ### Welcome to the BVC developer wiki!
 
-Welcome to a repository of helpful information regarding the BVC controller, and more specifically, regarding writing SDN applications that exercise the functionality of the BVC controller.
+Welcome to a repository of helpful information regarding the BVC controller, and more specifically, regarding writing SDN applications that exercise the functionality of the BVC controller. In this wiki you will find:
+* Links to important source of information for BVC code, documentation, and developing SDN applications using OpenDaylight
+* Wiki pages with information about various SDN application development topics, such as SDN application design, understanding MD-SAL, understanding YANG, and creating and debugging your application.
 
-#### What you will find here
+#### Important Links
 
-This wiki will provide you with links to useful information, such as information about the BVC controller itself, and about the OpenDaylight project, all available via the "Useful Links" sidebar on the right.
+The following links will be helpful in getting started with SDN application development on the BVC controller:
+
+
+
+This wiki will provide you with links to useful information, such as information about the BVC controller itself, the BVC controller code, and articles or wikis about Opendaylight-based controller topics.
 
 You will also find articles addressing various aspects of developing SDN applications for the BVC controller. Below are some pages you may be interested in:
 * [So you want to write an SDN application?](https://github.com/BRCDcomm/BVC/wiki/SDN-applications)
