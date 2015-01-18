@@ -26,6 +26,16 @@ The very nice thing about OpenDaylight, and hence the **Brocade Vyatta Controlle
 
 Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is about the worst thing you can do. _SDN applications need to be_ **designed** _before they can be_ **developed**.
 
+We classify two types of SDN applications:
+
+| SDN Application Class| Definition |
+| --- | --- |
+| **Reactive** | Depends on packets periodically being forwarded to the controller, in order to set transient forwarding rules on the device |
+| **Proactive** | Packets are not forwarded to the controller, but rather forwarding rules are set based on external configuration events |
+
+> **Important Note:** Both of these classes of SDN application are dynamic - they must be, that is the whole point being the agility and automation which is a fundamental part of SDN. However, _reactive_ applications are extremely dynamic, and flows are typically set to age out after a short time. _Proactive_ applications set flows dynamically, but only as a result of external stimuli such as traffic loads, failed links, or prioritization changes.
+
+
 
 
 #### SDN Applications Developed
