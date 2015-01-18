@@ -150,7 +150,7 @@ MD-SAL tutorials can be found on the Internet. Here are a few worth checking out
 | --- | --- |
 | ODL Toaster | [ODL toaster example](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
 | ODL Toaster Step-by-Step| [Step-by-Step ODL toaster example](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
-| SDN Hub | [ODL tutorial with MD-SAL section](http://sdnhub.org/tutorials/opendaylight/)   Note: remember to head to the end of the tutorial for MD-SAL info |
+| SDN Hub | [ODL tutorial with MD-SAL section](http://sdnhub.org/tutorials/opendaylight/)   Note: remember to head to the end of the tutorial for the MD-SAL information |
 | SDN Tutorials | [Many detailed MD-SAL code snippets](http://sdntutorials.com/category/md-sal/) |
 
 ---
