@@ -32,6 +32,24 @@ The following links will be helpful in getting started with SDN application deve
 
 For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog. It can be found [here](https://github.com/BRCDcomm/BVC/wiki/Home). FIX THIS LINK!
 
+---
+#### Writing SDN Applications
+---
+
+We have also provided a number of pages of our own, to help developers get up and running with SDN application development on the Brocade Vyatta Controller. Follow the links below to gain insights into SDN, SDN application development, and testing your SDN application:
+
+| Link | Title |
+| --- | --- |
+| [SDN Application Development](https://github.com/BRCDcomm/BVC/wiki/SDN-applications) | _So you want to write an SDN application?_ |
+| [MD-SAL](https://github.com/BRCDcomm/BVC/wiki/What-is-MD-SAL-and-why-should-I-care%3F) | _What is MD-SAL and why should I care?_ |
+| [YANG](https://github.com/BRCDcomm/BVC/wiki/The-Yin-of-YANG) | _The Yin of YANG_ |
+| [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing) | _Back off, I'm getting a bit Test-y_ |
+| Sample Applications | _Coming Soon_ |
+
+---
+#### Some Interesting External Links
+---
+
 ##### Helpful Opendaylight Wiki Pages
 
 As you know, the BVC controller is based upon OpenDaylight, and applications which are written for ODL will run on BVC as well. Consequently, information regarding developing SDN applications on ODL is relevant for developing applications on BVC as well. Exploring the ODL wiki pages is somewhat hit and miss regarding finding good pages. Below we list some relatively recent pages which have been made available within the ODL wiki
@@ -55,16 +73,3 @@ These web sites have some helpful tutorials and articles on various aspects of d
 * [SDNHub](www.sdnhub.org): Tutorials on Openflow, OpenDaylight
 * [SDNTutorials](www.sdntutorials.com): Information on OpenDaylight, MD-SAL, SDN, Testing
 
----
-#### Writing SDN Applications
----
-
-We have also provided a number of pages of our own, to help developers get up and running with SDN application development on the Brocade Vyatta Controller. Follow the links below to gain insights into SDN, SDN application development, and testing your SDN application:
-
-| Link | Title |
-| --- | --- |
-| [SDN Application Development](https://github.com/BRCDcomm/BVC/wiki/SDN-applications) | _So you want to write an SDN application?_ |
-| [MD-SAL](https://github.com/BRCDcomm/BVC/wiki/What-is-MD-SAL-and-why-should-I-care%3F) | _What is MD-SAL and why should I care?_ |
-| [YANG](https://github.com/BRCDcomm/BVC/wiki/The-Yin-of-YANG) | _The Yin of YANG_ |
-| [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing) | _Back off, I'm getting a bit Test-y_ |
-| Sample Applications | _Coming Soon_ |
