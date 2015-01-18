@@ -15,9 +15,22 @@ Let's get started.
 
 You are probably aware that with the first SDN controllers - starting as far back as 2008 - the APIs were all strongly tied to Openflow. Thus the applications developed were aligned with the southbound protocol - Openflow in this case.
 
-With the introduction of OpenDaylight, and specifically ODL's Service Abstraction Layer (SAL), the goal was to disassociate the application API from the southbound protocol _plugins_ - be that  Openflow, NETCONF, OVSDB, PCEP, BGP, SNMP, or whatever.
+With the introduction of OpenDaylight, and specifically ODL's Service Abstraction Layer (SAL), the goal was to disassociate the application API from the southbound protocol _plugins_ - be that Openflow, NETCONF, OVSDB, PCEP, BGP, SNMP, or whatever.
 
 Naturally this proved to be more difficult to realize in practice, than it was in theory. In spite of all of its intentions, the SAL became a hodgepodge of independent and discreet APIs - one set of APIs for each southbound protocol.
+
+> Note that for the most part, these APIs dealt directly with devices - calling an API resulted in a direct call to the southbound protocol plugin, and thence to the device.
+
+Given that an SDN controller would desire to control devices using multiple control-plane protocols, as listed above, how could this be accomplished?
+
+Two alternatives presented themselves:
+
+| Alternative | Description |
+| --- | --- |
+| Build a better SAL | Take the existing APIs for the different plugins, and attempt to come up with an API abstraction that meets all of their needs |
+| Use models | Implement a _model_ layer within the SAL which has SDN applications dealing with software _models_ of network devices, rather than directly with the devices themselves. |
+
+
 
 ---
 #### The Reason for MD-SAL
