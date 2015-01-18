@@ -43,6 +43,16 @@ We classify two types of SDN applications:
 
 #### SDN Applications Developed
 
+Developing your application on an SDN controller will ultimately come down to the APIs that are available to you for tasks such as learning about devices, topology, statistics, meters, flows, configurations, etc. As a developer there are two major groups of APIs, which have correlation to the _design_ choices described above:
+
+| Type of API | API |
+| --- | --- |
+| REST | [OpenDaylight REST API Reference](https://wiki.opendaylight.org/view/OpenDaylight_Controller:REST_Reference_and_Authentication) |
+| REST | Brocade Vyatta Controller RESTConf API Reference: _<IP-address>:8181/apidoc/explorer/index.html |
+| Java | OpenDaylight Java API Javadocs*
+
+> * Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail. Hopefully in the near future, as more people write applications to the Java APIs, ODL javadocs will find a permanent home.
+
 Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
 #### BVC Development Environment
