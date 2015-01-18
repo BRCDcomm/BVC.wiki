@@ -127,6 +127,18 @@ To summarize the steps you will follow in order to create your application:
 * Run the Maven archetype:generate command specifying the appropriate opendaylight group-id and artifact-id.
 * Provide answers regarding your application's group-id, artifact-id, version, packet prefix, etc.
 * Run the MD-SAL application generator
+
+As a result of this process, the application generator will automatically create the following:
+
+| Auto-generated Item | Description |
+| --- | --- |
+| Karaf features directory | Includes list of sample features to enable provider, consumer, and web applications |
+| YANG model | Simple YANG model which can be modified to specify the attributes of your model |
+| Provider | Sample provider application which implements the RPC service defined in your YANG model |
+| Consumer | Sample consumer application which can be extended to consume other model implementations within MD-SAL |
+| Web | Sample implementation of a _custom_ REST interface (note that this is in addition to the REST interfaces automatically generated for your application) |
+
+> **Note:** It is possible to remove unneeded projects if they are deemed unnecessary.
 ---
 #### Conclusion
 ---
