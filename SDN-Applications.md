@@ -16,14 +16,20 @@ But the fact is that there are actually multiple definitions of SDN. In order to
 
 | SDN Type | SDN Definition |
 | --- | --- |
-| Open SDN | This type of SDN is based on the Openflow protocol, allowing applications to be built for devices from a heterogeneous set of vendors, as long as their devices support Openflow |
-| SDN via Open APIs | This type of SDN features open APIs allowing application developers to create solutions using the provided APIs. Note that these APIs can exist on devices, on an SDN controller, or at policy-level APIs provided by applications running on top the SDN controller.
-| SDN via Overlays | This type of SDN is popular in data centers and solves a number of networking issues related to scale and automation |
+| _Open SDN_ | This type of SDN is based on the Openflow protocol, allowing applications to be built for devices from a heterogeneous set of vendors, as long as their devices support Openflow |
+| _SDN via Open APIs_ | This type of SDN features open APIs allowing application developers to create solutions using the provided APIs. Note that these APIs can exist on devices, on an SDN controller, or at policy-level APIs provided by applications running on top the SDN controller.
+| _SDN via Overlays_ | This type of SDN is popular in data centers and solves a number of networking issues related to scale and automation |
 
-The very nice thing about OpenDaylight, and hence the Brocade Vyatta Controller, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
+The very nice thing about OpenDaylight, and hence the **Brocade Vyatta Controller**, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
 
 #### SDN Applications Designed
 
+Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is about the worst thing you can do. _SDN applications need to be **designed** before they can be **developed**.
+
+
+
 #### SDN Applications Developed
+
+Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
 #### BVC Development Environment
