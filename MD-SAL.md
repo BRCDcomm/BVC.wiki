@@ -139,6 +139,7 @@ As a result of this process, the application generator will automatically create
 | Web | Sample implementation of a _custom_ REST interface (note that this is in addition to the REST interfaces automatically generated for your application) |
 
 > **Note:** It is possible to remove unneeded projects if they are deemed unnecessary.
+
 ---
 #### Conclusion
 ---
