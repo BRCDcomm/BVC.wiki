@@ -79,3 +79,9 @@ These web sites have some helpful tutorials and articles on various aspects of d
 * [SDNHub](www.sdnhub.org): Tutorials on Openflow, OpenDaylight
 * [SDNTutorials](www.sdntutorials.com): Information on OpenDaylight, MD-SAL, SDN, Testing
 
+---
+#### Conclusion
+---
+
+This home page for the Brocade Vyatta Controller wiki has provided information and helpful links to code, documentation, and internal and external tutorials and articles on developing SDN applications. Enjoy your experience with the BVC!
+
