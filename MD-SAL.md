@@ -70,6 +70,11 @@ MD-SAL attempts to accomplish this at a couple levels. Consider the following fi
 
 ![MD-SAL Declarative](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/ms-sal-declarative.PNG)
 
+In the figure you can see the following movements towards creating a _declarative_ environment:
+
+* **Device Level:** Because applications and modules communicate with the model, they are able to tell it _what_ to do; and the model can make the determination regarding _how_ to do it (e.g. via Openflow, NETCONF, or other protocol plugin).
+* **Policy Level:** Because modules built with MD-SAL are able to be service producers and consumers, it is possible to build policy layers into the controller infrastructure. By successfully doing this, declarative policy-based operations are possible.
+
 ---
 #### The Mechanics of MD-SAL
 ---
