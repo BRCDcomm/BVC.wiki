@@ -1,4 +1,4 @@
-**Links**
+**External Links**
 
 * [MyBrocade Home](my.brocade.com)
 * [Brocade Home](www.brocade.com)
