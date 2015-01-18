@@ -143,3 +143,5 @@ As a result of this process, the application generator will automatically create
 ---
 #### Conclusion
 ---
+
+In this section we have discussed MD-SAL - why MD-SAL is important and useful, and how to automatically generate a simple MD-SAL application. With this MD-SAL background, access to MD-SAL tools, and other sources of MD-SAL information, hopefully you will be on your way to creating SDN MD-SAL applications on the Brocade Vyatta Controller.
