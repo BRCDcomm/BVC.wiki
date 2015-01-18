@@ -101,13 +101,17 @@ In the figure above, "Model" shows up in multiple places:
 
 In the figure above, notice the references to YANG in the definition phase of your SDN application creation.
 
-MD-SAL uses YANG ("Yet Another Next Generation data modeling language") to define your model. Or more precisely, you will use YANG to define your model. As mentioned above, YANG tools will compile your YANG model into the appropriate files and build instructions that will be used in your MD-SAL application.
+MD-SAL uses YANG ("Yet Another Next Generation data modeling language") as the data modeling language of choice for your model. Thus you will use YANG to define the model or models which constitute your application. As mentioned above, YANG tools will compile your YANG model into the appropriate files and build instructions that will be used in your MD-SAL application.
 
-This wiki has a page on YANG for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page.
+This wiki has a page on YANG for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page. Please consult those pages for further YANG references.
 
 ##### Provider Implementation
 
-In the figure above
+In the figure above, the module in green represents the portion of the created application code that you will be modifying. This is your provider implementation; here you will write code to do whatever it is that your application or the model within your application does. The parts in red within the MD-SAL box are created automatically for you by the YANG tools that created the application.
+
+##### Maven Archetype
+
+If you are not familiar with Maven archetypes, they are templates for creating things that are of a particular _type_ or _pattern_. For MD-SAL there is a Maven archetype which generates the framework of your project, going through the steps shown in the diagram above.
 
 ---
 #### MD-SAL in Action
