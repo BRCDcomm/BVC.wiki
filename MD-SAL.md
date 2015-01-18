@@ -40,8 +40,20 @@ A few things of note in the figure above:
 This is the theory of MD-SAL communication, and how it proposes to insulate your SDN applications from the nuances of devices and device communication protocols.
 
 ---
-#### The Reasons for MD-SAL
+#### More Reasons for MD-SAL
 ---
+
+Let's examine a couple other reasons for MD-SAL. Consider the following figure:
+
+![MD-SAL Producers and Consumers](https://github.com/BRCDcomm/BVC/blob/master/images/organized-producer-consumer.PNG)
+
+In the figure, AD-SAL on the left has an SDN Application communicating with a set of separate and discreet application modules. If those application modules within the AD-SAL domain wish to communicate with each other, they must create some type of method of doing so, such as OSGi services, or even a message bus. But those applications need to define and implement those interfaces manually.
+
+With MD-SAL on the right however, each application is actually a _model_. And by definition, each model produces an API to which other application models can communicate. This produces an community of models, which of which can be both producers, and consumers, of the implemented services. This allows for organized distribution of responsibilities, and even layering of functionality.
+
+> As an example of this, the PathExplorer application of the BVC is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
+
+
 
 ---
 #### The Mechanics of MD-SAL
