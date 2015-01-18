@@ -30,14 +30,15 @@ Two alternatives presented themselves:
 | Build a better SAL | Take the existing APIs for the different plugins, and attempt to come up with an API abstraction that meets all of their needs |
 | Use models | Implement a _model_ layer within the SAL which has SDN applications dealing with software _models_ of network devices, rather than directly with the devices themselves. |
 
+The conclusion of the ODL designers was to create a new permutation of SAL, which was based on SDN applications interacting with models, rather than directly with devices. Consider the following figure:
 
 
 ---
-#### The Reason for MD-SAL
+#### The Reasons for MD-SAL
 ---
 
 ---
-#### The mechanics of MD-SAL
+#### The Mechanics of MD-SAL
 ---
 
 ---
