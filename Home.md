@@ -47,8 +47,8 @@ We have also provided a number of pages of our own, to help developers get up an
 | Link | Title |
 | --- | --- |
 | [SDN Application Development](https://github.com/BRCDcomm/BVC/wiki/SDN-applications) | _So you want to write an SDN application?_ |
-| [MD-SAL](https://github.com/BRCDcomm/BVC/wiki/What-is-MD-SAL-and-why-should-I-care%3F) | _What is MD-SAL and why should I care?_ |
-| [YANG](https://github.com/BRCDcomm/BVC/wiki/The-Yin-of-YANG) | _The Yin of YANG_ |
+| [MD-SAL](https://github.com/BRCDcomm/BVC/wiki/MD-SAL) | _What is MD-SAL and why should I care?_ |
+| [YANG](https://github.com/BRCDcomm/BVC/wiki/YANG) | _The Yin of YANG_ |
 | [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing) | _Back off, I'm getting a bit Test-y_ |
 | Sample Applications | _Coming Soon_ |
 
