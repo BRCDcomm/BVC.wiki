@@ -23,9 +23,18 @@ Two alternatives presented themselves:
 | Build a better SAL | Take the existing APIs for the different plugins, and attempt to come up with an API abstraction that meets all of their needs |
 | Use models | Implement a _model_ layer within the SAL which has SDN applications dealing with software _models_ of network devices, rather than directly with the devices themselves. |
 
-The conclusion of the ODL designers was to create a new permutation of SAL, which was based on SDN applications interacting with models, rather than directly with devices. Consider the following figure:
+The conclusion of the ODL designers was to create a new permutation of SAL, which was based on SDN applications interacting with models, rather than directly with devices. These differing APIs still exist, they have been renamed:
+
+* **AD-SAL:** API-Driven SAL, for communicating more directly with devices, using protocol(s) associated with the specific API.
+* **MD-SAL:** Model-Driven SAL, for communicating with model objects, which then have responsibility for communicating with devices in the manner which is most appropriate.
+
+Consider the following figure:
 
 ![AD-SAL versus MD-SAL](https://github.com/BRCDcomm/BVC/blob/master/images/ad-sal-v-md-sal.PNG)
+
+A few things of note in the figure above:
+
+* **Model:** "Models" exist in all controllers - they discovery devices, topology, hosts, etc., and make that information available to applications. The difference is that 
 
 ---
 #### The Reasons for MD-SAL
