@@ -63,4 +63,11 @@ Because of the Service Abstraction Layer functionality (explained in more detail
 #### Conclusion
 ---
 
-This concludes our brief discussion of developing SDN applications. For more information on topics such as MD-SAL, YANG, and Testing, return to the wiki home page and follow the links listed there.
+This concludes our brief discussion of developing SDN applications. You have learned about:
+
+* SDN application types: openflow-based, open APIs, overlays
+* Reactive versus Proactive SDN applications
+* SDN application programming languages and runtime ramifications
+* SDN controller APIs
+
+For more information on topics such as MD-SAL, YANG, and Testing, return to the wiki home page and follow the links listed there.
