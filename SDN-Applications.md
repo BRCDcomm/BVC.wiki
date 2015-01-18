@@ -36,7 +36,10 @@ We classify two types of SDN applications:
 > **Important Note:** Both of these classes of SDN application are dynamic - they must be, that is the whole point being the agility and automation which is a fundamental part of SDN. However, _reactive_ applications are extremely dynamic, and flows are typically set to age out after a short time. _Proactive_ applications set flows dynamically, but only as a result of external stimuli such as traffic loads, failed links, or prioritization changes.
 
 **Why is this important?** Understanding whether your application is going to be reactive or proactive sets the groundwork for your entire SDN application design. But it also helps you to understand the environment in which your SDN application will be running:
-* **Programming Language**: If you are writing a reactive application, you will need to develop your application in the native language of the controller since you will be using native-language APIs and callback mechanisms. In this case that language will be Java. Proactive applications often use RESTful APIs, which allows development to be done in any language you choose - even scripting languages.
+* _Programming Language_: If you are writing a reactive application, you will need to develop your application in the native language of the controller since you will be using native-language APIs and callback mechanisms. In this case that language will be Java. Proactive applications often use RESTful APIs, which allows development to be done in any language you choose - even scripting languages.
+* _Runtime Environment_: If you are writing a reactive application, you will be running inside the runtime environment of the controller. In our case that would be inside the Karaf OSGi container. Therefore your application will be co-resident on the same system as the controller. If you are writing a proactive application, you code can run anywhere you want - on a remote system, on the same system, in a different container, in the same container.
+
+> **Note:** Be aware that it is possible to develop SDN applications which have some reactive parts - subject to the constraints above - and some proactive parts. The distinctions above are provided to help developers to understand general SDN application types and the constraints placed on each.
 
 
 #### SDN Applications Developed
