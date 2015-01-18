@@ -8,7 +8,19 @@ So whether you are here of your own accord, or if your boss just told you "I wan
 #### SDN Applications Defined
 ---
 
-You may be asking why it is necessary to define the term "SDN", let along "SDN Applications". 
+You may be asking why it is necessary to define the term "SDN", let along "SDN Applications". However, you may also have heard people suggest that "SDN" stands for "still don't know". 
+
+> For those of us old enough to remember, that old SDN joke was stolen from an even older joke - anybody remember **ISDN**? The word way back then was that it stood for "I still don't know".
+
+But the fact is that there are actually multiple definitions of SDN. In order to truly understand what type of application you are building, it would be wise to understand what these different definitions are. So for the sake of discussion and to help us understand the SDN landscape just a little bit better, let us group SDN definitions into three classes:
+
+| SDN Type | SDN Definition |
+| --- | --- |
+| Open SDN | This type of SDN is based on the Openflow protocol, allowing applications to be built for devices from a heterogeneous set of vendors, as long as their devices support Openflow |
+| SDN via Open APIs | This type of SDN features open APIs allowing application developers to create solutions using the provided APIs. Note that these APIs can exist on devices, on an SDN controller, or at policy-level APIs provided by applications running on top the SDN controller.
+| SDN via Overlays | This type of SDN is popular in data centers and solves a number of networking issues related to scale and automation |
+
+The very nice thing about OpenDaylight, and hence the Brocade Vyatta Controller, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
 #### SDN Applications Designed
 
