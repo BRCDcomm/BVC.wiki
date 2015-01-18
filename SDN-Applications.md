@@ -24,7 +24,7 @@ The very nice thing about OpenDaylight, and hence the **Brocade Vyatta Controlle
 
 #### SDN Applications Designed
 
-Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is about the worst thing you can do. _SDN applications need to be **designed** before they can be **developed**_.
+Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is about the worst thing you can do. _SDN applications need to be_ **designed** _before they can be_ **developed**.
 
 
 
