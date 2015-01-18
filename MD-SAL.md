@@ -121,11 +121,12 @@ Some quick links to Maven Archetype information:
 | [Maven Archetype - Generate](http://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html) | Description of the specific Maven Archetype called "Generate" |
 | [MD-SAL Archetype](https://wiki.opendaylight.org/view/OpenDaylight_Toolkit:MD-SAL-Simple_Archetype) | OpenDaylight tutorial on creating an MD-SAL application using Maven's Generate Archetype. |
 
+To summarize the steps you will follow in order to create your application:
 
----
-#### MD-SAL in Action
----
-
+* Change directory to the location for your MD-SAL application.
+* Run the Maven archetype:generate command specifying the appropriate opendaylight group-id and artifact-id.
+* Provide answers regarding your application's group-id, artifact-id, version, packet prefix, etc.
+* Run the MD-SAL application generator
 ---
 #### Conclusion
 ---
