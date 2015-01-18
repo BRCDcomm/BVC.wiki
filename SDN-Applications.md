@@ -22,7 +22,9 @@ But the fact is that there are actually multiple definitions of SDN. In order to
 
 **Why is this important?** Because the nice thing about OpenDaylight, and hence the _Brocade Vyatta Controller_, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
 
+---
 #### SDN Applications Designed
+---
 
 Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is about the worst thing you can do. _SDN applications need to be_ **designed** _before they can be_ **developed**.
 
@@ -41,7 +43,9 @@ We classify two types of SDN applications:
 
 > **Note:** Be aware that it is possible to develop SDN applications which have some reactive parts - subject to the constraints above - and some proactive parts. The distinctions above are provided to help developers to understand general SDN application types and the development restrictions placed on each.
 
+---
 #### SDN Applications Developed
+---
 
 Developing your application on an SDN controller will ultimately come down to the APIs that are available to you for tasks such as learning about devices, topology, statistics, meters, flows, configurations, etc. As a developer there are two major groups of APIs, which have correlation to the _design_ choices described above:
 
@@ -55,4 +59,6 @@ Developing your application on an SDN controller will ultimately come down to th
 
 Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
+---
 #### BVC Development Environment
+---
