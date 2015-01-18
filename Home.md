@@ -15,8 +15,8 @@ The following links will be helpful in getting started with SDN application deve
 
 | Code | Link |
 | --- | --- |
-| Brocade Vyatta Controller Code | [bvc-1.1.1.zip](http://login.brocade.com) |
-| Brocade Vyatta Controller Dependencies | [bvc-dependencies-1.1.1.zip](http://login.brocade.com) |
+| Brocade Vyatta Controller Code | [bvc-1.1.1.zip](http://login.brocade.com) FIX THIS LINK |
+| Brocade Vyatta Controller Dependencies | [bvc-dependencies-1.1.1.zip](http://login.brocade.com) FIX THIS LINK |
 
 ##### BVC Controller Documentation
 
@@ -28,6 +28,10 @@ The following links will be helpful in getting started with SDN application deve
 | Brocade Vyatta Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
 | Brocade Vyatta Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
 
+##### Check out our Brocade Vyatta Controller blog!
+
+For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog. It can be found [here](https://github.com/BRCDcomm/BVC/wiki/Home). FIX THIS LINK!
+
 ##### Helpful Opendaylight Wiki Pages
 
 As you know, the BVC controller is based upon OpenDaylight, and applications which are written for ODL will run on BVC as well. Consequently, information regarding developing SDN applications on ODL is relevant for developing applications on BVC as well. Exploring the ODL wiki pages is somewhat hit and miss regarding finding good pages. Below we list some relatively recent pages which have been made available within the ODL wiki
@@ -36,11 +40,11 @@ As you know, the BVC controller is based upon OpenDaylight, and applications whi
 
 | ODL Development Topic | ODL Wiki Link |
 | --- | --- |
-| ODL Tutorials | [Home page for a sequence of under-development tutorials from ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
+| ODL Tutorials | [Home page for new tutorials for developing on ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
 | Karaf and POMs | [Tutorial on ODL's use of Karaf and POMs](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch0) |
 | Provider Basics | [Tutorial on MD-SAL providers in an ODL application](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch1) |
-| Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
-| Toaster Tutorial | [A different tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
+| Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
+| Toaster Tutorial | [A different tutorial on using YANG and MD-SAL to implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
 | MD-SAL FAQ | [Frequently asked questions regarding MD-SAL](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:FAQ) |
 | Karaf Step-by-Step | [Tutorial on using to use Karaf with ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch5) |
 
@@ -64,4 +68,3 @@ We have also provided a number of pages of our own, to help developers get up an
 | [YANG](https://github.com/BRCDcomm/BVC/wiki/The-Yin-of-YANG) | _The Yin of YANG_ |
 | [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing) | _Back off, I'm getting a bit Test-y_ |
 | Sample Applications | _Coming Soon_ |
-
