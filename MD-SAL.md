@@ -34,7 +34,10 @@ Consider the following figure:
 
 A few things of note in the figure above:
 
-* **Model:** "Models" exist in all controllers - they discovery devices, topology, hosts, etc., and make that information available to applications. The difference is that 
+* **Model:** "Models" exist in all controllers - they discover devices, topology, hosts, etc., and make that information available to applications. The difference is that with AD-SAL, the model provides information to the application. But with MD-SAL, the model is the mechanism for performing all operations on devices.
+* **API-Plugin Relationship:** With AD-SAL, there is one API library, but with multiple sets of APIs which interact directly with their respective plugins. With MD-SAL, the API provided interact with the more abstract model rather than with plugins, thus disassociating the API from the actual protocol plugin being used.
+
+This is the theory of MD-SAL communication, and how it proposes to insulate your SDN applications from the nuances of devices and device communication protocols.
 
 ---
 #### The Reasons for MD-SAL
