@@ -36,7 +36,7 @@ As you know, the BVC controller is based upon OpenDaylight, and applications whi
 
 | ODL Development Topic | ODL Wiki Link |
 | --- | --- |
-| ODL Tutorials  [Home page for a sequence of under-development tutorials from ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
+| ODL Tutorials | [Home page for a sequence of under-development tutorials from ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
 | Karaf and POMs | [Tutorial on ODL's use of Karaf and POMs](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch0) |
 | Provider Basics | [Tutorial on MD-SAL providers in an ODL application](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch1) |
 | Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
