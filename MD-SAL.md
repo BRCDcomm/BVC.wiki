@@ -113,6 +113,15 @@ In the figure above, the module in green represents the portion of the created a
 
 If you are not familiar with Maven archetypes, they are templates for creating things that are of a particular _type_ or _pattern_. For MD-SAL there is a Maven archetype which generates the framework of your project, going through the steps shown in the diagram above.
 
+Some quick links to Maven Archetype information:
+
+| Link | Information Provided |
+| --- | --- |
+| [Maven Archetypes](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html) | General discussion of Maven Archetypes |
+| [Maven Archetype - Generate](http://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html) | Description of the specific Maven Archetype called "Generate" |
+| [MD-SAL Archetype](https://wiki.opendaylight.org/view/OpenDaylight_Toolkit:MD-SAL-Simple_Archetype) | OpenDaylight tutorial on creating an MD-SAL application using Maven's Generate Archetype. |
+
+
 ---
 #### MD-SAL in Action
 ---
