@@ -30,7 +30,7 @@ The conclusion of the ODL designers was to create a new permutation of SAL, whic
 
 Consider the following figure:
 
-![AD-SAL versus MD-SAL](https://github.com/BRCDcomm/BVC/blob/master/images/ad-sal-v-md-sal.PNG)
+![AD-SAL versus MD-SAL](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/ad-sal-v-md-sal.PNG)
 
 A few things of note in the figure above:
 
@@ -43,9 +43,13 @@ This is the theory of MD-SAL communication, and how it proposes to insulate your
 #### More Reasons for MD-SAL
 ---
 
-Let's examine a couple other reasons for MD-SAL. Consider the following figure:
+Let's examine a couple other reasons for MD-SAL. 
 
-![MD-SAL Producers and Consumers](https://github.com/BRCDcomm/BVC/blob/master/images/organized-producer-consumer.PNG)
+##### Service Producers and Consumers.
+
+Consider the following figure:
+
+![MD-SAL Producers and Consumers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/organized-producer-consumer.PNG)
 
 In the figure, AD-SAL on the left has an SDN Application communicating with a set of separate and discreet application modules. If those application modules within the AD-SAL domain wish to communicate with each other, they must create some type of method of doing so, such as OSGi services, or even a message bus. But those applications need to define and implement those interfaces manually.
 
@@ -53,7 +57,18 @@ With MD-SAL on the right however, each application is actually a _model_. And by
 
 > As an example of this, the PathExplorer application of the BVC is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
 
+##### Declarative versus Imperative
 
+You may be familiar with the distinction between Declarative and Imperative, in the context of programming and programming languages. If so you are aware that:
+
+* **Declarative:** Means you tell the software or the system _what you want it to do_.
+* **Imperative:** Means you tell the software or the system _how you want to do it_.
+
+Clearly the goal in software, and with network control systems in general, is that you want to be able to tell the system _what you want it to do_, and you allow the system to decide _how to do it_.
+
+MD-SAL attempts to accomplish this at a couple levels. Consider the following figure:
+
+![MD-SAL Declarative](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/ms-sal-declarative.PNG)
 
 ---
 #### The Mechanics of MD-SAL
