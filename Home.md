@@ -30,7 +30,11 @@ The following links will be helpful in getting started with SDN application deve
 
 ##### Check out our Brocade Vyatta Controller blog!
 
-For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog. It can be found [here](https://github.com/BRCDcomm/BVC/wiki/Home). FIX THIS LINK!
+For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog.
+
+| Media | Title |
+| --- | --- |
+| Blog | [Writing SDN Applications with BVC](https://github.com/BRCDcomm/BVC/wiki/Home) |
 
 ---
 #### Writing SDN Applications
