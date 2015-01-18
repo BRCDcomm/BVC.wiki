@@ -46,6 +46,8 @@ We have also provided a number of pages of our own, to help developers get up an
 | [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing) | _Back off, I'm getting a bit Test-y_ |
 | Sample Applications | _Coming Soon_ |
 
+Like a normal wiki, expect the pages and articles above to be updated and enhanced over time. And more articles to be added. In short - _watch this space_.
+
 ---
 #### Some Interesting External Links
 ---
