@@ -55,7 +55,7 @@ Developing your application on an SDN controller will ultimately come down to th
 | REST | Brocade Vyatta Controller RESTConf API Reference: _<IP-address>:8181/apidoc/explorer/index.html |
 | Java | OpenDaylight Java API Javadocs*
 
-> * Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail. Hopefully in the near future, as more people write applications to the Java APIs, ODL javadocs will find a permanent home.
+> (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail. Hopefully in the near future, as more people write applications to the Java APIs, ODL javadocs will find a permanent home.
 
 Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
