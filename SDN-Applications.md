@@ -20,7 +20,7 @@ But the fact is that there are actually multiple definitions of SDN. In order to
 | _SDN via Open APIs_ | This type of SDN features open APIs allowing application developers to create solutions using the provided APIs. Note that these APIs can exist on devices, on an SDN controller, or at policy-level APIs provided by applications running on top the SDN controller.
 | _SDN via Overlays_ | This type of SDN is popular in data centers and solves a number of networking issues related to scale and automation |
 
-The very nice thing about OpenDaylight, and hence the **Brocade Vyatta Controller**, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
+**Why is this important?** Because the nice thing about OpenDaylight, and hence the **Brocade Vyatta Controller**, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
 
 #### SDN Applications Designed
 
@@ -35,7 +35,8 @@ We classify two types of SDN applications:
 
 > **Important Note:** Both of these classes of SDN application are dynamic - they must be, that is the whole point being the agility and automation which is a fundamental part of SDN. However, _reactive_ applications are extremely dynamic, and flows are typically set to age out after a short time. _Proactive_ applications set flows dynamically, but only as a result of external stimuli such as traffic loads, failed links, or prioritization changes.
 
-
+**Why is this important?** Understanding whether your application is going to be reactive or proactive sets the groundwork for your entire SDN application design. But it also helps you to understand the environment in which your SDN application will be running:
+* **Programming Language**: If you are writing a reactive application, you will need to develop your application in the native language of the controller since you will be using native-language APIs and callback mechanisms. In this case that language will be Java. Proactive applications often use RESTful APIs, which allows development to be done in any language you choose - even scripting languages.
 
 
 #### SDN Applications Developed
