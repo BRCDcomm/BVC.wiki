@@ -52,7 +52,7 @@ Developing your application on an SDN controller will ultimately come down to th
 | Type of API | API |
 | --- | --- |
 | REST | [OpenDaylight REST API Reference](https://wiki.opendaylight.org/view/OpenDaylight_Controller:REST_Reference_and_Authentication) |
-| REST | Brocade Vyatta Controller RESTConf API Reference: _<IP-address>:8181/apidoc/explorer/index.html |
+| REST | Brocade Vyatta Controller RESTConf API Reference: http://_ip-address_/apidoc/explorer/index.html |
 | Java | OpenDaylight Java API Javadocs*
 
 > (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail. Hopefully in the near future, as more people write applications to the Java APIs, ODL javadocs will find a permanent home.
@@ -60,5 +60,7 @@ Developing your application on an SDN controller will ultimately come down to th
 Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
 ---
-#### BVC Development Environment
+#### Conclusion
 ---
+
+This concludes our brief discussion of developing SDN applications. For more information on topics such as MD-SAL, YANG, and Testing, return to the wiki home page and follow the links listed there.
