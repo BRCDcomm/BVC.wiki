@@ -36,13 +36,20 @@ As you know, the BVC controller is based upon OpenDaylight, and applications whi
 
 | ODL Development Topic | ODL Wiki Link |
 | --- | --- |
-| ODL Tutorials Home | [Home page for a sequence of under-development tutorials from ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
+| ODL Tutorials  [Home page for a sequence of under-development tutorials from ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
 | Karaf and POMs | [Tutorial on ODL's use of Karaf and POMs](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch0) |
 | Provider Basics | [Tutorial on MD-SAL providers in an ODL application](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch1) |
 | Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
 | Toaster Tutorial | [A different tutorial on using YANG and MD-SAL to define and implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
 | MD-SAL FAQ | [Frequently asked questions regarding MD-SAL](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:FAQ) |
 | Karaf Step-by-Step | [Tutorial on using to use Karaf with ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch5) |
+
+##### Helpful SDN Application Development Web Sites
+
+These web sites have some helpful tutorials and articles on various aspects of developing SDN applications, which may be helpful as you build your SDN solution.
+
+* [SDNHub](www.sdnhub.org): Tutorials on Openflow, OpenDaylight
+* [SDNTutorials](www.sdntutorials.com): Information on OpenDaylight, MD-SAL, SDN, Testing
 
 ---
 #### Useful Articles on Writing SDN Applications
