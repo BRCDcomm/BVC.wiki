@@ -52,16 +52,14 @@ These web sites have some helpful tutorials and articles on various aspects of d
 * [SDNTutorials](www.sdntutorials.com): Information on OpenDaylight, MD-SAL, SDN, Testing
 
 ---
-#### Useful Articles on Writing SDN Applications
+#### Writing SDN Applications
 ---
 
-In this Wiki you will also find articles addressing various aspects of developing SDN applications for the BVC controller. Below are some pages you may be interested in:
+We have also provided a number of pages of our own, to help developers get up and running with SDN application development on the Brocade Vyatta Controller. Follow the links below to gain insights into SDN, SDN application development, and testing your SDN application:
 
-* [So you want to write an SDN application?](https://github.com/BRCDcomm/BVC/wiki/SDN-applications)
-* [What is MD-SAL and why should I care?](https://github.com/BRCDcomm/BVC/wiki/What-is-MD-SAL-and-why-should-I-care%3F)
-* [The Yin of YANG](https://github.com/BRCDcomm/BVC/wiki/The-Yin-of-YANG)
-* [Back off, I'm getting a bit Test-y](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing)
-* Sample applications please: Hello world, Hello device, Hello flows, Hello network
-
-
+* [SDN Application Development](https://github.com/BRCDcomm/BVC/wiki/SDN-applications): _So you want to write an SDN application?_
+* [MD-SAL](https://github.com/BRCDcomm/BVC/wiki/What-is-MD-SAL-and-why-should-I-care%3F): _What is MD-SAL and why should I care?_
+* [YANG](https://github.com/BRCDcomm/BVC/wiki/The-Yin-of-YANG): _The Yin of YANG_
+* [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing): _Back off, I'm getting a bit Test-y_
+* Sample applications please: _Coming Soon_
 
