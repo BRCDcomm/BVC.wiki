@@ -76,8 +76,38 @@ In the figure you can see the following movements towards creating a _declarativ
 * **Policy Level:** Because modules built with MD-SAL are able to be service producers and consumers, it is possible to build policy layers into the controller infrastructure. By successfully doing this, declarative policy-based operations are possible.
 
 ---
-#### The Mechanics of MD-SAL
+#### The Mechanics of MD-SAL Application Creation
 ---
+
+It's time to be brutally honest: MD-SAL is not for the faint of heart. It can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground. Be assured that this reality regarding MD-SAL is being addressed by the ODL community, in the form of tutorials, as well as eventually enhancements to make MD-SAL more accessible as a technology.
+
+But there is also good news for today: automatic application creation scripts have been built to simplify this application development startup process. This section provides an overview of the process.
+
+For the following discussion, consult the following diagram:
+
+![MD-SAL Application Creation Process](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/md-sal-app-creation.PNG)
+
+##### Model
+
+Remember that with MD-SAL, applications are built using Models. You will be creating a model or models; you will be interfacing with a model or models. So if you want to implement an MD-SAL application, you will be creating a model or a set of models, which will become services accessible by other applications.
+
+In the figure above, "Model" shows up in multiple places:
+
+* **Define Model:** You will use YANG to define your model.
+* **Compile Model:** Once your model is defined, you will use YANG tools to compile your model.
+* **Model Artifacts:** Once your model is compiled, there will be a number of artifacts created, which includes a RESTCONF API, and the skeleton for your model's implementation.
+
+##### YANG
+
+In the figure above, notice the references to YANG in the definition phase of your SDN application creation.
+
+MD-SAL uses YANG ("Yet Another Next Generation data modeling language") to define your model. Or more precisely, you will use YANG to define your model. As mentioned above, YANG tools will compile your YANG model into the appropriate files and build instructions that will be used in your MD-SAL application.
+
+This wiki has a page on YANG for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page.
+
+##### Provider Implementation
+
+In the figure above
 
 ---
 #### MD-SAL in Action
