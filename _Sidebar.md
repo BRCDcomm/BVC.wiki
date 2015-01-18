@@ -1,5 +1,4 @@
-**Useful Links** 
-* [BVC v1.1.1](www.brocade.com)  
-* [BVC Documentation](www.brocade.com)  
+**External Links** 
+ 
 * [OpenDaylight Project](www.opendaylight.org)  
 * [OpenDaylight Wiki](wiki.opendaylight.org)  
