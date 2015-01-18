@@ -1,13 +1,6 @@
 ### What is MD-SAL and why should I care?
 
-Welcome to the BVC wiki page(s) relating to MD-SAL. In this page we will dive into:
-
-* MD-SAL Background
-* MD-SAL Benefits
-* MD-SAL Mechanics
-* MD-SAL in action
-
-Let's get started.
+Welcome to the BVC wiki page(s) relating to MD-SAL. In this page we will dive into the background of MD-SAL, its benefits, and how it actually works.
 
 ---
 #### The Background of MD-SAL
@@ -32,6 +25,7 @@ Two alternatives presented themselves:
 
 The conclusion of the ODL designers was to create a new permutation of SAL, which was based on SDN applications interacting with models, rather than directly with devices. Consider the following figure:
 
+![AD-SAL versus MD-SAL](https://github.com/BRCDcomm/BVC/blob/master/images/ad-sal-v-md-sal.PNG)
 
 ---
 #### The Reasons for MD-SAL
