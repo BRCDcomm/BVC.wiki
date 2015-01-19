@@ -34,7 +34,7 @@ For up-to-date blog entries about various topics surrounding the Brocade Vyatta 
 
 | Media | Title |
 | --- | --- |
-| Blog | [Writing SDN Applications with BVC](https://github.com/BRCDcomm/BVC/wiki/Home) |
+| Blog | [Writing SDN Applications with BVC](http://brcdcomm.github.io/BVC/) |
 
 ---
 #### Writing SDN Applications
