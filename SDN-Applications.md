@@ -55,17 +55,17 @@ Developing your application on an SDN controller will ultimately come down to th
 
 > (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail.
 
-Because of the Service Abstraction Layer functionality (explained in more detail [elsewhere](), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
+Because of the Service Abstraction Layer functionality (explained in more detail [elsewhere](https://github.com/BRCDcomm/BVC/wiki/MD-SAL), applications can be written which interact with devices using different southbound protocols, such as Openflow, NETCONF, or others. This abstraction is provided by OpenDaylight and hence the BVC, and allows you to write any of the different types of SDN applications listed at the beginning of this article.
 
 ---
 #### Conclusion
 ---
 
-This concludes our brief discussion of developing SDN applications. You have learned about:
+This concludes our discussion on developing SDN applications. You have learned about:
 
 * SDN application types: openflow-based, open APIs, overlays
-* Reactive versus Proactive SDN applications
+* Reactive versus proactive SDN applications
 * SDN application programming languages and runtime ramifications
 * SDN controller APIs
 
-For more information on topics such as MD-SAL, YANG, and Testing, return to the wiki home page and follow the links listed there.
+For more information on other topics, return to the wiki home page and follow the links listed there.
