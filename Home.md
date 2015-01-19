@@ -15,8 +15,8 @@ The following links will be helpful in getting started with SDN application deve
 
 | Code | Link |
 | --- | --- |
-| Brocade Vyatta Controller Code | [bvc-1.1.1.zip](http://login.brocade.com) FIX THIS LINK |
-| Brocade Vyatta Controller Dependencies | [bvc-dependencies-1.1.1.zip](http://login.brocade.com) FIX THIS LINK |
+| Brocade Vyatta Controller Code | [Access via MyBrocade](http://login.brocade.com) |
+| Brocade Vyatta Controller Dependencies | [Access via MyBrocade](http://login.brocade.com) FIX THIS LINK |
 
 ##### BVC Controller Documentation
 
