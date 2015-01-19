@@ -1,1 +1,1 @@
-[Back to BVC Wiki home page](https://github.com/BRCDcomm/BVC/wiki)
+(c) Copyright 2015 Brocade 
