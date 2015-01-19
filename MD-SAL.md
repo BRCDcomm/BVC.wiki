@@ -79,9 +79,9 @@ In the figure you can see the following movements towards creating a _declarativ
 #### The Mechanics of MD-SAL Application Creation
 ---
 
-If we are honest honest, we realize that today, MD-SAL application development can be a bit challenging. It can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground. Be assured that this reality regarding MD-SAL is being addressed by the ODL community, in the form of tutorials, as well as eventually enhancements to make MD-SAL more accessible as a technology.
+If we are honest honest, we realize that today, MD-SAL application development can be a bit challenging. In fact it can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground.
 
-But there is also good news for today: automatic application creation scripts have been built to simplify this application development startup process. This section provides an overview of the process.
+But there is good news: automatic application creation scripts have been built to simplify this application development startup process. This section provides an overview of the process.
 
 For the following discussion, consult the following diagram:
 
@@ -89,25 +89,25 @@ For the following discussion, consult the following diagram:
 
 ##### Model
 
-Remember that with MD-SAL, applications are built using Models. You will be creating a model or models; you will be interfacing with a model or models. So if you want to implement an MD-SAL application, you will be creating a model or a set of models, which will become services accessible by other applications.
+Remember that with MD-SAL, applications are built using models. You will be creating a model or models; and you will be interfacing with a model or models. So if you want to implement an MD-SAL application, you will be creating one or more models, which may then become services accessible to other applications running on the controller.
 
 In the figure above, "Model" shows up in multiple places:
 
 * **Define Model:** You will use YANG to define your model.
 * **Compile Model:** Once your model is defined, you will use YANG tools to compile your model.
-* **Model Artifacts:** Once your model is compiled, there will be a number of artifacts created, which includes a RESTCONF API, and the skeleton for your model's implementation.
+* **Model Artifacts:** Once your model is compiled, there will be a number of artifacts created, which includes a model, a RESTCONF API, provider and consumer code: basically the skeleton for your application.
 
 ##### YANG
 
 In the figure above, notice the references to YANG in the definition phase of your SDN application creation.
 
-MD-SAL uses YANG ("Yet Another Next Generation data modeling language") as the data modeling language of choice for your model. Thus you will use YANG to define the model or models which constitute your application. As mentioned above, YANG tools will compile your YANG model into the appropriate files and build instructions that will be used in your MD-SAL application.
+MD-SAL uses YANG as the data modeling language of choice for your application. Thus you will use YANG to define the model or models which constitute your application. As mentioned above, YANG tools will compile your YANG model into the appropriate folders, files and build instructions that will be used in constructing and compiling your MD-SAL application.
 
-This wiki has a page on YANG for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page. Please consult those pages for further YANG references.
+This wiki has a page on YANG for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page. Please consult those pages for further YANG information and instruction.
 
 ##### Provider Implementation
 
-In the figure above, the module in green represents the portion of the created application code that you will be modifying. This is your provider implementation; here you will write code to do whatever it is that your application or the model within your application does. The parts in red within the MD-SAL box are created automatically for you by the YANG tools that created the application.
+In the figure above, the module in green represents the portion of the created application code that you will be modifying. This is your provider implementation; here you will write code to do whatever it is that your application or the model within your application does. The elements in red within the MD-SAL box are created automatically for you by the YANG tools that created the application.
 
 ##### Maven Archetype
 
@@ -126,7 +126,8 @@ To summarize the steps you will follow in order to create your application:
 * Change directory to the location for your MD-SAL application.
 * Run the Maven archetype:generate command specifying the appropriate opendaylight group-id and artifact-id.
 * Provide answers regarding your application's group-id, artifact-id, version, packet prefix, etc.
-* Run the MD-SAL application generator
+* Run the MD-SAL application generator to create your application files, folders, and build instructions.
+* Build your application.
 
 As a result of this process, the application generator will automatically create the following:
 
@@ -144,7 +145,7 @@ As a result of this process, the application generator will automatically create
 #### External MD-SAL Links
 ---
 
-MD-SAL tutorials can be found on the Internet. Here are a few worth checking out:
+MD-SAL tutorials can be found in many places. Here are a few worth checking out:
 
 | Source | Link |
 | --- | --- |
@@ -157,4 +158,4 @@ MD-SAL tutorials can be found on the Internet. Here are a few worth checking out
 #### Conclusion
 ---
 
-In this section we have discussed MD-SAL - why MD-SAL is important and useful, and how to automatically generate a simple MD-SAL application. With this MD-SAL background, access to MD-SAL tools, and other sources of MD-SAL information, hopefully you will be on your way to creating SDN MD-SAL applications on the Brocade Vyatta Controller.
+In this section we have discussed MD-SAL - why MD-SAL was created, what makes it appealing and useful, and how to automatically generate a simple MD-SAL application. With this MD-SAL background, access to MD-SAL tools, and other sources of MD-SAL information, hopefully you will be on your way to creating SDN MD-SAL applications on the Brocade Vyatta Controller.
