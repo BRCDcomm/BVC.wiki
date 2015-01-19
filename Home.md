@@ -49,8 +49,11 @@ We have also provided a number of pages of our own, to help developers get up an
 | [SDN Application Development](https://github.com/BRCDcomm/BVC/wiki/SDN-applications) | _So you want to write an SDN application?_ |
 | [MD-SAL](https://github.com/BRCDcomm/BVC/wiki/MD-SAL) | _What is MD-SAL and why should I care?_ |
 | [YANG](https://github.com/BRCDcomm/BVC/wiki/YANG) | _The Yin of YANG_ |
-| [SDN Testing](https://github.com/BRCDcomm/BVC/wiki/SDN-Testing) | _Back off, I'm getting a bit Test-y_ |
-| Sample Applications | _Coming Soon_ |
+
+Over time we will be adding more pages with more helpful information related to developing SDN applications on the Brocade Vyatta Controller. Some topics to look for:
+
+* Sample applications: Hello world, hello device, hello flows, hello complete application
+* Testing applications: Testing methodologies, SDN considerations, network emulators, testing for scale
 
 ---
 #### Some Interesting External Links
