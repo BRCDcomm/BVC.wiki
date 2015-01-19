@@ -89,7 +89,12 @@ If you are looking for something a little closer to home - home being ODL and th
 | [Ping](https://wiki.opendaylight.org/view/Ping) | MD-SAL application to ping a network device |
 | [Toaster](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) | Our old friend the toaster, step-by-step |
 
-If you have been through the page on MD-SAL, you know about the Maven Archetype that can be used to build a skeletal MD-SAL application. When you do this, you will 
+If you have gone through the page on MD-SAL, you understand that you can generate a simple, skeletal MD-SAL application using the Maven Archetype functionality. Once you have done this, you will have YANG models created for you in each of the relevant modules:
+
+* Model: model/src/main/yang/task.yang
+* Provider: provider/src/main/yang/task-provider-impl.yang
+* Consumer: consumer/src/main/yang/task-consumer-impl.yang
+
 ---
 #### Conclusion
 ---
