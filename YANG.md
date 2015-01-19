@@ -31,15 +31,17 @@ This page is not intended to be a tutorial on YANG, as this is done adequately e
 
 The links above provide good tutorials on YANG and how it is used.
 
+
+---
+#### How does BVC (and ODL) use YANG?
+---
+
 If you are looking for something a little closer to home - home being ODL and the Brocade Vyatta Controller - there are some examples of the use of YANG in defining MD-SAL applications. The following lists the major examples of YANG definitions for MD-SAL applications:
 
 | Application | Description |
 | --- | --- |
 | [Ping](https://wiki.opendaylight.org/view/Ping) | MD-SAL application to ping a network device |
 | [Toaster](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) | Our old friend the toaster, step-by-step |
----
-#### How does BVC (and ODL) use YANG?
----
 
 ---
 #### Conclusion
