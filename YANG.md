@@ -1,6 +1,6 @@
 ### The Yin of YANG
 
-"What's up with YANG" you may be asking yourself? This page will attempt to answer some of your questions about this topic. On this page you will learn about why we needed YANG, what YANG is, and how BVC and ODL use YANG for developing SDN applications.
+"What's up with YANG" you may be asking yourself? This page will attempt to answer some of your questions about this topic. On this page you will learn about why we needed YANG in the first place, what YANG is, and how BVC and ODL use YANG for developing SDN applications.
 
 ---
 #### Why YANG?
@@ -8,15 +8,15 @@
 
 Network management and control systems use protocols for exchanging configuration and operational information with network devices. The earliest common protocol was the [Simple Network Management Protocol](http://en.wikipedia.org/wiki/Simple_Network_Management_Protocol) (SNMP), which used a data modeling language called [Structure of Management Information](http://en.wikipedia.org/wiki/Structure_of_Management_Information) (SMI).
 
-As NETCONF became popular as a successor to SNMP, a new data modeling language was needed, one which was updated to today's environment, and which defines aspects of a data model such as APIs to be called (referred to as "RPCs"), and Notifications to be sent (from the data model to subscribers). For these reasons, YANG is the chosen data modeling language for NETCONF.
+But this was over 25 years ago. SMI became SMIv2, and eventually people began looking for a "next generation" data modeling language.
+
+As NETCONF became popular as a successor to SNMP, a new data modeling language was needed even more, one which was updated to today's environment, and which defines new aspects of a data model such as APIs to be called (referred to as "RPCs"), and notifications to be sent (from the data model to subscribers). For these reasons, YANG was developed as the chosen data modeling language for NETCONF.
 
 > **Note:** If you are thinking "SMI is to SNMP as YANG is to NETCONF", you are exactly correct.
 
-However - and this is important - as a language for defining the attributes, APIs, and notifications of a model, YANG is the chosen language for MD-SAL. Applications use YANG to define the RPCs that will become RESTCONF APIs; to specify the information (data) contained in the object being modeled; and to specify any notifications to be sent to interested listeners.
+However - and this is important - as a language for defining the attributes, APIs, and notifications of a model, YANG was recognized as useful in contexts other than just NETCONF. One of those contexts is MD-SAL. MD-SAL applications now use YANG to define the RPCs that will become RESTCONF APIs; to specify the information (data) contained in the object being modeled; and to specify any notifications to be sent to interested listeners.
 
-> **Note:** So although YANG has historically been linked to NETCONF, for MD-SAL application development, YANG's use as a modeling language is entirely independent of NETCONF.
-
-
+> **Note:** You will see many links to pages in which YANG and NETCONF are discussed together, almost as one. But remember that for YANG's use as a modeling language with MD-SAL applications, NETCONF is not involved.
 ---
 #### What exactly is YANG?
 ---
