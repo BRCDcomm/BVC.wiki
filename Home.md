@@ -73,7 +73,7 @@ As you know, the BVC controller is based upon OpenDaylight, and applications whi
 | Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
 | Toaster Tutorial | [A different tutorial on using YANG and MD-SAL to implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
 | MD-SAL FAQ | [Frequently asked questions regarding MD-SAL](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:FAQ) |
-| Karaf Step-by-Step | [Tutorial on using to use Karaf with ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch5) |
+| Karaf Step-by-Step | [Tutorial on using to use Karaf with ODL](https://wiki.opendaylight.org/view/Karaf:Step_by_Step_Guide) |
 
 ##### Helpful SDN Application Development Web Sites
 
@@ -87,4 +87,3 @@ These web sites have some helpful tutorials and articles on various aspects of d
 ---
 
 This home page for the Brocade Vyatta Controller wiki has provided information and helpful links to code, documentation, and internal and external tutorials and articles on developing SDN applications. Enjoy your experience with the BVC!
-
