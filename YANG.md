@@ -89,7 +89,7 @@ If you are looking for something a little closer to home - home being ODL and th
 | [Ping](https://wiki.opendaylight.org/view/Ping) | MD-SAL application to ping a network device |
 | [Toaster](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) | Our old friend the toaster, step-by-step |
 
-If you have gone through the page on MD-SAL, you understand that you can generate a simple, skeletal MD-SAL application using the Maven Archetype functionality. Once you have done this, you will have YANG models created for you in each of the relevant modules:
+If you have gone through the page in this wiki on MD-SAL, you understand that you can generate a simple, skeletal MD-SAL application using the Maven Archetype functionality. Once you have done this, you will have YANG models created for you in each of the relevant modules:
 
 * Model: model/src/main/yang/task.yang
 * Provider: provider/src/main/yang/task-provider-impl.yang
@@ -98,3 +98,5 @@ If you have gone through the page on MD-SAL, you understand that you can generat
 ---
 #### Conclusion
 ---
+
+Clearly YANG is fundamental to the definition of MD-SAL applications. We have seen why it exists, what it is all about, and how it is used by ODL and by the Brocade Vyatta Controller. Hopefully this background will assist you as you embark on the journey of developing SDN applications on the BVC.
