@@ -33,155 +33,47 @@ The links above provide good tutorials on YANG and how it is used.
 
 Although this is not a tutorial, a simple YANG definition of DHCP may be helpful here.
 
-> **Note:** The example below is taking from the yang-central web site
+> **Note:** The example below is taking from the yang-central web site. While it does not show RPC calls or Notifications, it does provide a flavor for what YANG is all about.
 
-```yang
-module dhcp {
-  namespace "http://example.com/ns/dhcp";
-  prefix dhcp;
+```
+module acme-system {
+    namespace "http://acme.example.com/system";
+    prefix "acme";
 
-  import yang-types { prefix yang; }
-  import inet-types { prefix inet; }
-  import ieee-types { prefix ieee; }
-  import interfaces { prefix if; }
-
-  organization "yang-central.org";
-  description "Partial data model for DHCP, based on the config of
-               the ISC DHCP reference implementation.";
-
-  container dhcp {
+    organization "ACME Inc.";
+    contact "joe@acme.example.com";
     description
-      "configuration and operational parameters for a DHCP server.";
+        "The module for entities implementing the ACME system.";
 
-    leaf max-lease-time {
-      type uint32;
-      units seconds;
-      default 7200;
+    revision 2007-11-05 {
+        description "Initial revision.";
     }
 
-    leaf default-lease-time {
-      type uint32;
-      units seconds;
-      must '$this <= ../max-lease-time' {
-        error-message
-          "The default-lease-time must be less than max-lease-time";
-      }
-      default 600;
-    }
+    container system {
+        leaf host-name {
+            type string;
+            description "Hostname for this system";
+        }
 
-    uses subnet-list;
+        leaf-list domain-search {
+            type string;
+            description "List of domain names to search";
+        }
 
-    container shared-networks {
-      list shared-network {
-        key name;
-        leaf name {
-          type string;
-        }
-        uses subnet-list;
-      }
-    }
-  }
-
-  grouping subnet-list {
-    description "A reusable list of subnets";
-    list subnet {
-      key "network prefix-length";
-      leaf network {
-        type inet:ip-address;
-      }
-      leaf prefix-length {
-        type uint8 {
-          range "0..128";
-        }
-      }
-      container range {
-        presence "enables dynamic address assignment";
-        leaf dynamic-bootp {
-          type empty;
-          description
-            "Allows BOOTP clients to get addresses in this range";
-        }
-        leaf low {
-          type inet:ip-address;
-          mandatory true;
-        }
-        leaf high {
-          type inet:ip-address;
-          mandatory true;
-        }
-      }
-
-      container dhcp-options {
-        description "Options in the DHCP protocol";
-        container router-list {
-          leaf-list router {
-            type inet:host;
-            ordered-by user;
-            reference "RFC 2132, sec. 3.8";
-          }
-        }
-        container domain-list {
-          leaf-list domain-name {
-            type inet:domain-name;
-            reference "RFC 2132, sec. 3.17";
-          }
-        }
-        list custom {
-          key option;
-          leaf option {
-            type uint32;
-          }
-          choice type {
-            leaf ipv4-address {
-              type inet:ipv4-address;
+        list interface {
+            key "name";
+            description "List of interfaces in the system";
+            leaf name {
+                type string;
             }
-            leaf string {
-              type string;
+            leaf type {
+                type string;
             }
-          }
+            leaf mtu {
+                type int32;
+            }
         }
-      }
-
-      leaf max-lease-time {
-        type uint32;
-        units seconds;
-        default 7200;
-      }
-
-      container leases {
-        config false;
-        description
-          "Contains status information about active leases.";
-        list lease {
-          key address;
-
-          leaf address {
-            type inet:ip-address;
-          }
-          leaf starts {
-            type yang:date-and-time;
-          }
-          leaf ends {
-            type yang:date-and-time;
-          }
-          leaf mac-address {
-            type yang:phys-address;
-          }
-        }
-      }
-
-      container interface-filter {
-        description
-          "The DHCP server will only respond to requests for this
-           subnet when they come from one of these interfaces";
-        leaf-list interface {
-          type keyref {
-            path "/if:interfaces/if:interface/if:ifName";
-          }
-        }
-      }
     }
-  }
 }
 ```
 
