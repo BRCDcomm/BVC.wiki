@@ -12,7 +12,7 @@ As NETCONF became popular as a successor to SNMP, a new data modeling language w
 
 > **Note:** If you are thinking "SMI is to SNMP as YANG is to NETCONF", you are exactly correct.
 
-However - and this is important as a language for defining the attributes, APIs, and notifications of a model, YANG is the chosen language for MD-SAL. Applications use YANG to define the RPCs that will become RESTCONF APIs; to specify the information (data) contained in the object being modeled; and to specify any notifications to be sent to interested listeners.
+However - and this is important - as a language for defining the attributes, APIs, and notifications of a model, YANG is the chosen language for MD-SAL. Applications use YANG to define the RPCs that will become RESTCONF APIs; to specify the information (data) contained in the object being modeled; and to specify any notifications to be sent to interested listeners.
 
 > **Note:** So although YANG has historically been linked to NETCONF, for MD-SAL application development, YANG's use as a modeling language is entirely independent of NETCONF.
 
@@ -29,7 +29,14 @@ This page is not intended to be a tutorial on YANG, as this is done adequately e
 | [NETCONF Central](http://www.netconfcentral.org/) | NETCONF-oriented but with much information about YANG, including RFCs and tutorials |
 | [NETCONF-YANG paper](http://www.tail-f.com/wordpress/wp-content/uploads/2013/02/Tail-f-Presentation-Netconf-Yang.pdf) | Tail-F document describing both NETCONF and YANG |
 
+The links above provide good tutorials on YANG and how it is used.
 
+If you are looking for something a little closer to home - home being ODL and the Brocade Vyatta Controller - there are some examples of the use of YANG in defining MD-SAL applications. The following lists the major examples of YANG definitions for MD-SAL applications:
+
+| Application | Description |
+| --- | --- |
+| [Ping](https://wiki.opendaylight.org/view/Ping) | MD-SAL application to ping a network device |
+| [Toaster](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) | Our old friend the toaster, step-by-step |
 ---
 #### How does BVC (and ODL) use YANG?
 ---
