@@ -31,6 +31,160 @@ This page is not intended to be a tutorial on YANG, as this is done adequately e
 
 The links above provide good tutorials on YANG and how it is used.
 
+Although this is not a tutorial, a simple YANG definition of DHCP may be helpful here.
+
+> **Note:** The example below is taking from the yang-central web site
+
+```yang
+module dhcp {
+  namespace "http://example.com/ns/dhcp";
+  prefix dhcp;
+
+  import yang-types { prefix yang; }
+  import inet-types { prefix inet; }
+  import ieee-types { prefix ieee; }
+  import interfaces { prefix if; }
+
+  organization "yang-central.org";
+  description "Partial data model for DHCP, based on the config of
+               the ISC DHCP reference implementation.";
+
+  container dhcp {
+    description
+      "configuration and operational parameters for a DHCP server.";
+
+    leaf max-lease-time {
+      type uint32;
+      units seconds;
+      default 7200;
+    }
+
+    leaf default-lease-time {
+      type uint32;
+      units seconds;
+      must '$this <= ../max-lease-time' {
+        error-message
+          "The default-lease-time must be less than max-lease-time";
+      }
+      default 600;
+    }
+
+    uses subnet-list;
+
+    container shared-networks {
+      list shared-network {
+        key name;
+        leaf name {
+          type string;
+        }
+        uses subnet-list;
+      }
+    }
+  }
+
+  grouping subnet-list {
+    description "A reusable list of subnets";
+    list subnet {
+      key "network prefix-length";
+      leaf network {
+        type inet:ip-address;
+      }
+      leaf prefix-length {
+        type uint8 {
+          range "0..128";
+        }
+      }
+      container range {
+        presence "enables dynamic address assignment";
+        leaf dynamic-bootp {
+          type empty;
+          description
+            "Allows BOOTP clients to get addresses in this range";
+        }
+        leaf low {
+          type inet:ip-address;
+          mandatory true;
+        }
+        leaf high {
+          type inet:ip-address;
+          mandatory true;
+        }
+      }
+
+      container dhcp-options {
+        description "Options in the DHCP protocol";
+        container router-list {
+          leaf-list router {
+            type inet:host;
+            ordered-by user;
+            reference "RFC 2132, sec. 3.8";
+          }
+        }
+        container domain-list {
+          leaf-list domain-name {
+            type inet:domain-name;
+            reference "RFC 2132, sec. 3.17";
+          }
+        }
+        list custom {
+          key option;
+          leaf option {
+            type uint32;
+          }
+          choice type {
+            leaf ipv4-address {
+              type inet:ipv4-address;
+            }
+            leaf string {
+              type string;
+            }
+          }
+        }
+      }
+
+      leaf max-lease-time {
+        type uint32;
+        units seconds;
+        default 7200;
+      }
+
+      container leases {
+        config false;
+        description
+          "Contains status information about active leases.";
+        list lease {
+          key address;
+
+          leaf address {
+            type inet:ip-address;
+          }
+          leaf starts {
+            type yang:date-and-time;
+          }
+          leaf ends {
+            type yang:date-and-time;
+          }
+          leaf mac-address {
+            type yang:phys-address;
+          }
+        }
+      }
+
+      container interface-filter {
+        description
+          "The DHCP server will only respond to requests for this
+           subnet when they come from one of these interfaces";
+        leaf-list interface {
+          type keyref {
+            path "/if:interfaces/if:interface/if:ifName";
+          }
+        }
+      }
+    }
+  }
+}
+```
+
 
 ---
 #### How does BVC (and ODL) use YANG?
@@ -43,6 +197,7 @@ If you are looking for something a little closer to home - home being ODL and th
 | [Ping](https://wiki.opendaylight.org/view/Ping) | MD-SAL application to ping a network device |
 | [Toaster](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) | Our old friend the toaster, step-by-step |
 
+If you have been through the page on MD-SAL, you know about the Maven Archetype that can be used to build a skeletal MD-SAL application. When you do this, you will 
 ---
 #### Conclusion
 ---
