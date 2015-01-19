@@ -6,15 +6,15 @@ Welcome to the BVC wiki page(s) relating to MD-SAL. In this page we will dive in
 #### The Background of MD-SAL
 ---
 
-You are probably aware that with the first SDN controllers - starting as far back as 2008 - the APIs were all strongly tied to Openflow. Thus the applications developed were aligned with the southbound protocol - Openflow in this case.
+You are probably aware that with the first SDN controllers - starting as far back as 2008 - the controller APIs were all strongly tied to Openflow. Thus the applications developed were aligned directly with the specific southbound protocol - Openflow in this case.
 
-With the introduction of OpenDaylight, and specifically ODL's Service Abstraction Layer (SAL), the goal was to disassociate the application API from the southbound protocol _plugins_ - be that Openflow, NETCONF, OVSDB, PCEP, BGP, SNMP, or whatever.
+With the introduction of OpenDaylight, and specifically with ODL's Service Abstraction Layer (SAL), one of the goals was to disassociate the application API from the southbound protocol _plugins_ - be that Openflow, NETCONF, OVSDB, PCEP, BGP, SNMP, or whatever.
 
-Naturally this proved to be more difficult to realize in practice, than it was in theory. In spite of all of its intentions, the SAL became a hodgepodge of independent and discreet APIs - one set of APIs for each southbound protocol.
+In actuality, this abstraction proved to be more difficult to realize in practice than it was in theory. In spite of all of its good intentions, the initial attempt at SAL became a collection of independent and discreet APIs - basically with one set of APIs for each southbound protocol.
 
 > Note that for the most part, these APIs dealt directly with devices - calling an API resulted in a direct call to the southbound protocol plugin, and thence to the device.
 
-Given that an SDN controller would desire to control devices using multiple control-plane protocols, as listed above, how could this be accomplished?
+Given that an SDN application could possibly desire to control devices using multiple control-plane protocols, such as those listed above, how could this be accomplished?
 
 Two alternatives presented themselves:
 
@@ -23,7 +23,7 @@ Two alternatives presented themselves:
 | Build a better SAL | Take the existing APIs for the different plugins, and attempt to come up with an API abstraction that meets all of their needs |
 | Use models | Implement a _model_ layer within the SAL which has SDN applications dealing with software _models_ of network devices, rather than directly with the devices themselves. |
 
-The conclusion of the ODL designers was to create a new permutation of SAL, which was based on SDN applications interacting with models, rather than directly with devices. These differing APIs still exist, they have been renamed:
+The conclusion of the ODL designers was to create a new type of SAL, which would be based on SDN applications interacting with models, rather than directly with devices. As a result, there are now two different types of service abstraction, as shown below:
 
 * **AD-SAL:** API-Driven SAL, for communicating more directly with devices, using protocol(s) associated with the specific API.
 * **MD-SAL:** Model-Driven SAL, for communicating with model objects, which then have responsibility for communicating with devices in the manner which is most appropriate.
@@ -34,8 +34,8 @@ Consider the following figure:
 
 A few things of note in the figure above:
 
-* **Model:** "Models" exist in all controllers - they discover devices, topology, hosts, etc., and make that information available to applications. The difference is that with AD-SAL, the model provides information to the application. But with MD-SAL, the model is the mechanism for performing all operations on devices.
-* **API-Plugin Relationship:** With AD-SAL, there is one API library, but with multiple sets of APIs which interact directly with their respective plugins. With MD-SAL, the API provided interact with the more abstract model rather than with plugins, thus disassociating the API from the actual protocol plugin being used.
+* **Model:** Note that in truth, "models" exist in all controllers - controllers discover devices, topology, hosts, etc., and then make that inventory information available to applications. The difference is that with AD-SAL, this inventory "model" only provides this information to the application. But with MD-SAL, in addition to providing information, the model is importantly the mechanism for performing all _operations_ on devices.
+* **API-Plugin Relationship:** With AD-SAL, there is one API library, but with multiple sets of APIs which interact directly with their respective plugins. With MD-SAL, the API provided interacts with the more abstract model rather than with plugins, thus disassociating the API from the actual protocol plugin being used.
 
 This is the theory of MD-SAL communication, and how it proposes to insulate your SDN applications from the nuances of devices and device communication protocols.
 
@@ -51,20 +51,20 @@ Consider the following figure:
 
 ![MD-SAL Producers and Consumers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/organized-producer-consumer.PNG)
 
-In the figure, AD-SAL on the left has an SDN Application communicating with a set of separate and discreet application modules. If those application modules within the AD-SAL domain wish to communicate with each other, they must create some type of method of doing so, such as OSGi services, or even a message bus. But those applications need to define and implement those interfaces manually.
+In the figure, AD-SAL on the left has an SDN application communicating with a another set of independent application modules. If those application modules within the AD-SAL domain wish to communicate with each other, they must create some type of method of doing so, such as utilizing OSGi services, or even a message bus. But those applications need to define and implement those communication interfaces manually.
 
-With MD-SAL on the right however, each application is actually a _model_. And by definition, each model produces an API to which other application models can communicate. This produces an community of models, which of which can be both producers, and consumers, of the implemented services. This allows for organized distribution of responsibilities, and even layering of functionality.
+With the MD-SAL example on the right however, each application is actually a _model_. And by definition, each model produces an API to which other application models can communicate. This produces an community of models, some of which can be both producers, and consumers, of the implemented services. This allows for organized distribution of responsibilities, and even layering of functionality.
 
 > As an example of this, the PathExplorer application of the BVC is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
 
 ##### Declarative versus Imperative
 
-You may be familiar with the distinction between Declarative and Imperative, in the context of programming and programming languages. If so you are aware that:
+You may be familiar with the distinction between the "declarative" versus "imperative" methods of configuring systems. These concepts are present in the context of programming and programming languages as well. The general idea of these methods is as follows:
 
-* **Declarative:** Means you tell the software or the system _what you want it to do_.
-* **Imperative:** Means you tell the software or the system _how you want to do it_.
+* **Declarative:** In this method you tell the software or the system _what you want it to do_.
+* **Imperative:** In this method you tell the software or the system _how you want to do it_.
 
-Clearly the goal in software, and with network control systems in general, is that you want to be able to tell the system _what you want it to do_, and you allow the system to decide _how to do it_.
+Quite often the goal in software, and with network control systems in general, is that you want to be able to tell the system _what you want it to do_, and you allow the system to decide _how to do it_.
 
 MD-SAL attempts to accomplish this at a couple levels. Consider the following figure:
 
@@ -72,14 +72,14 @@ MD-SAL attempts to accomplish this at a couple levels. Consider the following fi
 
 In the figure you can see the following movements towards creating a _declarative_ environment:
 
-* **Device Level:** Because applications and modules communicate with the model, they are able to tell it _what_ to do; and the model can make the determination regarding _how_ to do it (e.g. via Openflow, NETCONF, or other protocol plugin).
+* **Device Level:** Because applications and modules communicate with the model, they are able to tell it _what_ to do; and the model can make the determination regarding _how_ to do it (e.g. via Openflow, NETCONF, or another protocol plugin).
 * **Policy Level:** Because modules built with MD-SAL are able to be service producers and consumers, it is possible to build policy layers into the controller infrastructure. By successfully doing this, declarative policy-based operations are possible.
 
 ---
 #### The Mechanics of MD-SAL Application Creation
 ---
 
-It's time to be brutally honest: MD-SAL is not for the faint of heart. It can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground. Be assured that this reality regarding MD-SAL is being addressed by the ODL community, in the form of tutorials, as well as eventually enhancements to make MD-SAL more accessible as a technology.
+If we are honest honest, we realize that today, MD-SAL application development can be a bit challenging. It can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground. Be assured that this reality regarding MD-SAL is being addressed by the ODL community, in the form of tutorials, as well as eventually enhancements to make MD-SAL more accessible as a technology.
 
 But there is also good news for today: automatic application creation scripts have been built to simplify this application development startup process. This section provides an overview of the process.
 
