@@ -22,6 +22,7 @@ This page is not intended to be a tutorial on YANG, as this is done adequately e
 | --- | --- |
 | [Yang Central](http://www.yang-central.org/twiki/bin/view/Main/WebHome) | Location for all things related to YANG, including tutorials, documents, examples |
 | [NETCONF Central](http://www.netconfcentral.org/) | NETCONF-oriented but with much information about YANG, including RFCs and tutorials |
+| [Tail-F] | [NETCONF-YANG paper](http://www.tail-f.com/wordpress/wp-content/uploads/2013/02/Tail-f-Presentation-Netconf-Yang.pdf) [NETCONF-YANG slideshow](http://www.slideshare.net/tailfsystems/netconf-yang-tutorial) |
  
 
 ---
