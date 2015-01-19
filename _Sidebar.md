@@ -1,6 +1,6 @@
 **Useful Links**
 
 * [BVC Wiki Home](https://github.com/BRCDcomm/BVC/wiki)  
-* [BVC Blog]()
+* [BVC Blog](http://brcdcomm.github.io/BVC/)
 * [Brocade Home](www.brocade.com)  
 * [MyBrocade Home](my.brocade.com)
