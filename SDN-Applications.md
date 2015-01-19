@@ -1,50 +1,48 @@
 ###So you think you want to write an SDN application?
 
-If you believe you want to write an SDN application, you've come to the right place. In these pages we will define the different types of SDN applications, help you to understand how to design SDN applications, help you to actually write SDN applications, and show you the ways in which the BVC controller is a great choice for helping you to do so.
+If you believe you want to write an SDN application, you've come to the right place. In these pages we will define the different types of SDN applications, help you to understand how to design those types of applications, help you to actually get started writing those applications, and show you the ways in which the BVC controller is a great choice for helping you to do so.
 
-So whether you are here of your own accord, or if your boss just told you "I want you to start writing SDN applications", this article should help you get started.
+So whether you are here of your own accord, or if your boss just told you "I want you to start writing SDN applications", this page (and the others on this wiki) should help you get started.
 
 ---
-#### SDN Applications Defined
+#### SDN Applications Definitions
 ---
 
-You may be asking why it is necessary to define the term "SDN", let along "SDN Applications". However, you may also have heard people suggest that "SDN" stands for "still don't know". 
+You may be asking why it is necessary to define the term "SDN", let alone "SDN Applications". Software Defined Networking has been around for a while - haven't we gotten past the definition part? 
 
-> For those of us old enough to remember, that old SDN joke was stolen from an even older joke - anybody remember **ISDN**? The word way back then was that it stood for "I still don't know".
-
-But the fact is that there are actually multiple definitions of SDN. In order to truly understand what type of application you are building, it would be wise to understand what these different definitions are. So for the sake of discussion and to help us understand the SDN landscape just a little bit better, let us group SDN definitions into three classes:
+But the fact is that there are actually multiple definitions of SDN. In order to truly understand what type of application you are building, it would be wise to understand what these different definitions are. So for the sake of discussion and to help us understand the SDN landscape just a little bit better, let us group SDN into three general categories:
 
 | SDN Type | SDN Definition |
 | --- | --- |
 | _Open SDN_ | This type of SDN is based on the Openflow protocol, allowing applications to be built for devices from a heterogeneous set of vendors, as long as their devices support Openflow |
 | _SDN via Open APIs_ | This type of SDN features open APIs allowing application developers to create solutions using the provided APIs. Note that these APIs can exist on devices, on an SDN controller, or at policy-level APIs provided by applications running on top the SDN controller.
-| _SDN via Overlays_ | This type of SDN is popular in data centers and solves a number of networking issues related to scale and automation |
+| _SDN via Overlays_ | This type of SDN is popular in data centers and attempts to solve a number of networking issues related to scale and automation |
 
-**Why is this important?** Because the nice thing about OpenDaylight, and hence the _Brocade Vyatta Controller_, is that with it, you can build any of the above types of SDN solutions. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
+**Why is this important?** It is important to understand these definitions because one positive aspect about OpenDaylight, and hence about Brocade Vyatta Controller, is that with it, you can build any of the above types of SDN applications. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
 
 ---
-#### SDN Applications Designed
+#### SDN Applications Design
 ---
 
-Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is about the worst thing you can do. _SDN applications need to be_ **designed** _before they can be_ **developed**.
+Us software developers often tend to want to jump right into writing software. Sometimes, especially in Agile development environments, this is acceptable. However, in other environments - and SDN is one - jumping into code immediately is not always a good idea. _SDN applications need to be_ **designed** _before they can be_ **developed**.
 
 We classify two types of SDN applications:
 
-| SDN Application Class| Definition |
+| SDN Application Class | Definition |
 | --- | --- |
 | **Reactive** | Depends on packets periodically being forwarded to the controller, in order to set transient forwarding rules on the device |
-| **Proactive** | Packets are not forwarded to the controller, but rather forwarding rules are set based on external configuration events |
+| **Proactive** | Packets are not forwarded to the controller, but rather forwarding rules are set based on initial configuration and on external change events |
 
-> **Important Note:** Both of these classes of SDN application are dynamic - they must be, that is the whole point being the agility and automation which is a fundamental part of SDN. However, _reactive_ applications are extremely dynamic, and flows are typically set to age out after a short time. _Proactive_ applications set flows dynamically, but only as a result of external stimuli such as traffic loads, failed links, or prioritization changes.
+> **Important Note:** Both of these classes of SDN application are dynamic - they must be, since that is the whole point behind the agility and automation which is a fundamental part of SDN. However, _reactive_ applications are extremely dynamic, and flows or configurations on a device are changing all of the time. _Proactive_ applications will set flows dynamically, but only as a result of external stimuli such as traffic load changes, failed links, or modification to prioritization requirements.
 
 **Why is this important?** Understanding whether your application is going to be reactive or proactive sets the groundwork for your entire SDN application design. But it also helps you to understand the environment in which your SDN application will be running:
-* _Programming Language_: If you are writing a reactive application, you will need to develop your application in the native language of the controller since you will be using native-language APIs and callback mechanisms. In this case that language will be Java. Proactive applications often use RESTful APIs, which allows development to be done in any language you choose - even scripting languages.
-* _Runtime Environment_: If you are writing a reactive application, you will be running inside the runtime environment of the controller. In our case that would be inside the Karaf OSGi container. Therefore your application will be co-resident on the same system as the controller. If you are writing a proactive application, you code can run anywhere you want - on a remote system, on the same system, in a different container, in the same container.
+* _Programming Language_: If you are writing a reactive application, you will need to develop your application in the native language of the controller since you will be using native-language APIs and callback mechanisms. With the BVC, that language will be Java. On the other hand, proactive applications often use RESTful APIs, which allows for development to be done in any language you choose - even scripting languages.
+* _Runtime Environment_: If you are writing a reactive application, you will be running inside the runtime environment of the controller. In our case that would be inside the Karaf OSGi container. Therefore your application will be co-resident on the same system as the controller. If you are writing a proactive application, you code can run anywhere you want - on a remote system, on the same system, in a different container, or in the same container.
 
 > **Note:** Be aware that it is possible to develop SDN applications which have some reactive parts - subject to the constraints above - and some proactive parts. The distinctions above are provided to help developers to understand general SDN application types and the development restrictions placed on each.
 
 ---
-#### SDN Applications Developed
+#### SDN Application Development
 ---
 
 Developing your application on an SDN controller will ultimately come down to the APIs that are available to you for tasks such as learning about devices, topology, statistics, meters, flows, configurations, etc. As a developer there are two major groups of APIs, which have correlation to the _design_ choices described above:
@@ -55,9 +53,9 @@ Developing your application on an SDN controller will ultimately come down to th
 | REST | Brocade Vyatta Controller RESTConf API Reference: http://_ip-address_/apidoc/explorer/index.html |
 | Java | OpenDaylight Java API Javadocs*
 
-> (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail. Hopefully in the near future, as more people write applications to the Java APIs, ODL javadocs will find a permanent home.
+> (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail.
 
-Because of the Service Abstraction Layer functionality (explained in more detail elsewhere), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
+Because of the Service Abstraction Layer functionality (explained in more detail [elsewhere](), applications can be written which interact with devices using Openflow, or another network control protocol such as NETCONF.
 
 ---
 #### Conclusion
