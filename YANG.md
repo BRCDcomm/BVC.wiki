@@ -22,7 +22,7 @@ However - and this is important - as a language for defining the attributes, API
 #### What exactly is YANG?
 ---
 
-This page is not intended to be a tutorial on YANG, as this is done adequately elsewhere. Below are a few useful links for learning more about the details of YANG:
+This page is not intended to be a tutorial on YANG, as this is done adequately elsewhere. In fact, below are a few useful links for learning more about the details of YANG:
 
 | YANG Link | Description |
 | --- | --- |
@@ -30,11 +30,9 @@ This page is not intended to be a tutorial on YANG, as this is done adequately e
 | [NETCONF Central](http://www.netconfcentral.org/) | NETCONF-oriented but with much information about YANG, including RFCs and tutorials |
 | [NETCONF-YANG paper](http://www.tail-f.com/wordpress/wp-content/uploads/2013/02/Tail-f-Presentation-Netconf-Yang.pdf) | Tail-F document describing both NETCONF and YANG |
 
-The links above provide good tutorials on YANG and how it is used.
+> **Note:** The links above provide good tutorials on YANG and how it is used, but remember that NETCONF is not relevant to our discussion of MD-SAL's usage of YANG.
 
-Although this is not a tutorial, a simple YANG definition of DHCP may be helpful here.
-
-> **Note:** The example below is taking from the yang-central web site. While it does not show RPC calls or Notifications, it does provide a flavor for what YANG is all about.
+Although this is not a tutorial, a simple YANG definition may be helpful here, to give you a flavor for how the language is used. The example below is taking from the yang-central web site.
 
 ```
 module acme-system {
@@ -83,7 +81,7 @@ module acme-system {
 #### How does BVC (and ODL) use YANG?
 ---
 
-If you are looking for something a little closer to home - home being ODL and the Brocade Vyatta Controller - there are some examples of the use of YANG in defining MD-SAL applications. The following lists the major examples of YANG definitions for MD-SAL applications:
+If you are looking for something a little closer to home - home being ODL and the Brocade Vyatta Controller - there are some examples available of the use of YANG in defining MD-SAL applications. The following lists the major examples of YANG definitions for MD-SAL applications:
 
 | Application | Description |
 | --- | --- |
@@ -95,6 +93,8 @@ If you have gone through the page in this wiki on MD-SAL, you understand that yo
 * Model: model/src/main/yang/task.yang
 * Provider: provider/src/main/yang/task-provider-impl.yang
 * Consumer: consumer/src/main/yang/task-consumer-impl.yang
+
+Examining these auto-generated YANG files for your MD-SAL application will give you an idea of how it is used in the definition and creation of model-based applications in ODL and the Brocade Vyatta Controller.
 
 ---
 #### Conclusion
