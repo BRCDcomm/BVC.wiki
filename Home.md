@@ -11,17 +11,18 @@ The following links will be helpful in getting started with SDN application deve
 
 ##### BVC Software Downloads
 
-> **Note:** You will need to log into your MyBrocade account in order to download the code for your free trial.
+> **Note:** Either of these links will take you to the place where you can download the BVC code. The Store displays other interesting products and solutions, some of which can also be obtained on a free trial basis.
 
-| Code & Docs | Link |
+| Location | Link |
 | --- | --- |
-| Brocade Vyatta Controller Code and Documents| Get started on your open SDN road test: [Free 60-Day Trial](http://www.brocade.com/forms/jsp/vyatta-controller/index.jsp?src=SEM&lsd=GGL&lst=Display&cn=SDN-GDG-15Q1-EVAL-Vyatta-Controller&cid=lp_networkdestiny2_so_ggl_00001) | 
+| BVC Promotional Site | [Form: Free 60-Day Brocade Vyatta Controller Trial](http://www.brocade.com/forms/jsp/vyatta-controller/index.jsp?src=SEM&lsd=GGL&lst=Display&cn=SDN-GDG-15Q1-EVAL-Vyatta-Controller&cid=lp_networkdestiny2_so_ggl_00001) |
+| Brocade Store | [Store: Free 60-Day Brocade Vyatta Controller Trial](https://store.brocade.com/store/catalog) |
 
 ##### BVC Controller Documentation
 
-Documentation comes along with the Free Trial listed above. However, if you just want the documentation, you can grab it from our repository here.
+Documentation comes along with the Free Trial listed above. However, if you want or need the documentation only, you can grab it from our repository by using the links below.
 
-> **Note:** After clicking on any of the following links, select "View Raw" to download the PDF document to your system. These documents are also available via your MyBrocade login.
+> **Note:** After clicking on any of the following links, select "View Raw" to download the PDF document to your system.
 
 | Document | Link |
 | --- | --- |
