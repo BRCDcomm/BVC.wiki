@@ -1,6 +1,6 @@
 ### The Yin of YANG
 
-"What's up with YANG" you may be asking yourself? This page will attempt to answer some, and hopefully many, of your questions about YANG.
+"What's up with YANG" you may be asking yourself? This page will attempt to answer some of your questions about this topic. On this page you will learn about why we needed YANG, what YANG is, and how BVC and ODL use YANG for developing SDN applications.
 
 ---
 #### Why YANG?
