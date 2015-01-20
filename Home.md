@@ -18,7 +18,7 @@ The following links will be helpful in getting started with SDN application deve
 | BVC Promotional Site | [Form: Free 60-Day Brocade Vyatta Controller Trial](http://www.brocade.com/forms/jsp/vyatta-controller/index.jsp?src=SEM&lsd=GGL&lst=Display&cn=SDN-GDG-15Q1-EVAL-Vyatta-Controller&cid=lp_networkdestiny2_so_ggl_00001) |
 | Brocade Store | [Store: Free 60-Day Brocade Vyatta Controller Trial](https://store.brocade.com/store/catalog) |
 
-##### BVC Controller Documentation
+##### BVC Documentation
 
 Documentation comes along with the Free Trial listed above. However, if you want or need the documentation only, you can grab it from our repository by using the links below.
 
@@ -30,6 +30,13 @@ Documentation comes along with the Free Trial listed above. However, if you want
 | Brocade Vyatta Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
 | Brocade Vyatta Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
 
+##### Brocade Developer Community
+
+Stay connected to the growing community of Brocade developers and contributors. Here you can read articles, join discussions, and find links to all kinds of useful information and materials. The links below will take you to Brocade DevNet, Brocade Community Discussions, and to the main Brocade Community home page.
+
+
+| [DevNet Home](http://community.brocade.com/devnet) | [Community Discussions](http://community.brocade.com/t5/Discuss/ct-p/Discuss) | [Community Home](http://community.brocade.com/) |
+ 
 ##### Check out our Brocade Vyatta Controller blog!
 
 For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog.
