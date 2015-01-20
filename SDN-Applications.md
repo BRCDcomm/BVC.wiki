@@ -18,7 +18,7 @@ But the fact is that there are actually multiple definitions of SDN. In order to
 | _SDN via Open APIs_ | This type of SDN features open APIs allowing application developers to create solutions using the provided APIs. Note that these APIs can exist on devices, on an SDN controller, or at policy-level APIs provided by applications running on top the SDN controller.
 | _SDN via Overlays_ | This type of SDN is popular in data centers and attempts to solve a number of networking issues related to scale and automation |
 
-**Why is this important?** It is important to understand these definitions because one positive aspect about OpenDaylight, and hence about Brocade Vyatta Controller, is that with it, you can build any of the above types of SDN applications. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
+**Why is this important?** It is important to understand these definitions because one positive aspect about OpenDaylight, and hence about the Brocade Vyatta Controller, is that with it, you can build any of the above types of SDN applications. Your application is not limited to Openflow, and it isn't limited to only working in Overlay environments. The APIs provided by the controller allow for a wide and flexible range of application types.
 
 ---
 #### SDN Applications Design
