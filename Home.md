@@ -37,7 +37,7 @@ Stay connected to the growing community of Brocade developers and contributors. 
 
 | [DevNet Home](http://community.brocade.com/devnet) | [Community Discussions](http://community.brocade.com/t5/Discuss/ct-p/Discuss) | [Community Home](http://community.brocade.com/) |
  
-##### Check out our Brocade Vyatta Controller blog!
+##### Check out our Brocade Vyatta Controller Blog!
 
 For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog.
 
