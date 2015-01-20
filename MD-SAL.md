@@ -1,6 +1,6 @@
 ### What is MD-SAL and why should I care?
 
-Welcome to the BVC wiki page(s) relating to MD-SAL. In this page we will dive into the background of MD-SAL, its benefits, and how it actually works.
+Welcome to the Brocade Vyatta Controller wiki page(s) relating to MD-SAL. In this page we will dive into the background of MD-SAL, its benefits, and how it actually works.
 
 ---
 #### The Background of MD-SAL
@@ -55,7 +55,7 @@ In the figure, AD-SAL on the left has an SDN application communicating with a an
 
 With the MD-SAL example on the right however, each application is actually a _model_. And by definition, each model produces an API to which other application models can communicate. This produces an community of models, some of which can be both producers, and consumers, of the implemented services. This allows for organized distribution of responsibilities, and even layering of functionality.
 
-> As an example of this, the PathExplorer application of the BVC is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
+> As an example of this, the PathExplorer application of the Brocade Vyatta Controller is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
 
 ##### Declarative versus Imperative
 
