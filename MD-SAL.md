@@ -10,7 +10,7 @@ You are probably aware that with the first SDN controllers - starting as far bac
 
 With the introduction of OpenDaylight, and specifically with ODL's Service Abstraction Layer (SAL), one of the goals was to disassociate the application API from the southbound protocol _plugins_ - be that Openflow, NETCONF, OVSDB, PCEP, BGP, SNMP, or whatever.
 
-In actuality, this abstraction proved to be more difficult to realize in practice than it was in theory. In spite of all of its good intentions, the initial attempt at SAL became a collection of independent and discreet APIs - basically with one set of APIs for each southbound protocol.
+In actuality, this abstraction proved to be more difficult to realize in practice than it was in theory. In spite of all of its good intentions, the initial attempt at SAL became a collection of independent and discrete APIs - basically with one set of APIs for each southbound protocol.
 
 > Note that for the most part, these APIs dealt directly with devices - calling an API resulted in a direct call to the southbound protocol plugin, and thence to the device.
 
@@ -51,7 +51,7 @@ Consider the following figure:
 
 ![MD-SAL Producers and Consumers](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/organized-producer-consumer.PNG)
 
-In the figure, AD-SAL on the left has an SDN application communicating with a another set of independent application modules. If those application modules within the AD-SAL domain wish to communicate with each other, they must create some type of method of doing so, such as utilizing OSGi services, or even a message bus. But those applications need to define and implement those communication interfaces manually.
+In the figure, AD-SAL on the left has an SDN application communicating with another set of independent application modules. If those application modules within the AD-SAL domain wish to communicate with each other, they must create some type of method of doing so, such as utilizing OSGi services, or even a message bus. But those applications need to define and implement those communication interfaces manually.
 
 With the MD-SAL example on the right however, each application is actually a _model_. And by definition, each model produces an API to which other application models can communicate. This produces an community of models, some of which can be both producers, and consumers, of the implemented services. This allows for organized distribution of responsibilities, and even layering of functionality.
 
