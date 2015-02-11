@@ -10,7 +10,7 @@ You are probably aware that with the first SDN controllers - starting as far bac
 
 With the introduction of OpenDaylight, and specifically with ODL's Service Abstraction Layer (SAL), one of the goals was to disassociate the application API from the southbound protocol _plugins_ - be that Openflow, NETCONF, OVSDB, PCEP, BGP, SNMP, or whatever.
 
-In actuality, this abstraction proved to be more difficult to realize in practice than it was in theory. In spite of all of its good intentions, the initial attempt at SAL became a collection of independent and discrete APIs - basically with one set of APIs for each southbound protocol.
+In actuality, this abstraction proved to be more difficult to realize in practice than it was in theory. In spite of all of its good intentions, the initial attempt at an abstraction layer - SAL - became a collection of independent and discrete APIs - basically with one set of APIs for each southbound protocol.
 
 > Note that for the most part, these APIs dealt directly with devices - calling an API resulted in a direct call to the southbound protocol plugin, and thence to the device.
 
