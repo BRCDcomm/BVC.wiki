@@ -79,7 +79,7 @@ In the figure you can see the following movements towards creating a _declarativ
 #### The Mechanics of MD-SAL Application Creation
 ---
 
-If we are honest honest, we realize that today, MD-SAL application development can be a bit challenging. In fact it can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground.
+If we are honest, we realize that today, MD-SAL application development can be a bit challenging. In fact it can be very difficult to create all of the pieces and parts that are required in order to get your MD-SAL application off the ground.
 
 But there is good news: automatic application creation scripts have been built to simplify this application development startup process. This section provides an overview of the process.
 
