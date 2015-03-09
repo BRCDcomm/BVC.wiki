@@ -40,6 +40,24 @@ A few things of note in the figure above:
 This is the theory of MD-SAL communication, and how it proposes to insulate your SDN applications from the nuances of devices and device communication protocols.
 
 ---
+#### "Model-Driven"? Haven't I heard this before?
+---
+
+Along the lines of "model-driven" being such a great idea, you may be asking yourself, "If it is such a great idea, why hasn't anybody thought of doing it before?" The answer to that question is - they have. Consider the following diagram:
+
+![Model-Driven Network Management](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/model-driven-nms.PNG)
+
+As it turns out, folks have been building "model-driven" systems for quite a while in various places, particularly those related to network management. With the advent of object-oriented design and object-oriented programming languages, network management systems have been building models of the network, and using those models as a means of abstracting the details of actual network devices, and presenting that abstracted view to the applications above. 
+
+Thus, this model-driven design would shield applications and application developers from requiring intimate knowledge of the nuances and idiosyncrasies of each network device type. As seen in the figure above, the many and varied CLI commands, different across each manufacturer and device type, are hidden from the application.
+
+In a sense you may consider MD-SAL as an evolutionary step forward from this object-oriented design of network management systems. Previously, traditional network management did a fine job of reading and displaying device status and traffic statistics, and in doing some amount of configuration and firmware management. But those systems were never able to achieve the more dynamic and robust network control that is promised by software defined networking.
+
+> **Note:** It is important to remember, however, that SDN controllers are not attempting to displace network management systems. Network management systems will continue to discover and map networks, monitor devices, track firmware and configuration changes, create trouble tickets, etc., into the foreseeable future.
+
+So SDN builds on the model-driven approach of previous systems and adds fine-tuned device control and network agility to the solution.
+
+---
 #### More Reasons for MD-SAL
 ---
 
