@@ -42,6 +42,46 @@ We classify two types of SDN applications:
 > **Note:** Be aware that it is possible to develop SDN applications which have some reactive parts - subject to the constraints above - and some proactive parts. The distinctions above are provided to help developers to understand general SDN application types and the development restrictions placed on each.
 
 ---
+#### SDN Application Environments
+---
+
+SDN applications can be deployed into a couple of different execution environments: _Internal_ and _External_.
+
+* **Internal Applications**: Applications that are deployed internally run inside the _container_ that is hosting the rest of the OpenDaylight controller software.
+* **External Applications**: Applications that are deployed externally run outside the container that is hosting the rest of the OpenDaylight controller software.
+
+The following diagram shows _Internal_ applications (on the left), and _External_ applications (on the right).
+
+![Internal versus external applications](https://github.com/BRCDcomm/BVC/blob/master/images/internal-external-apps.PNG)
+
+Notice how internal applications are running inside the OSGi container which also holds the main controller code. And external applications are independent of that container, and communicate with the controller (and other controller-based services) using the RESTful APIs provided.
+
+The execution environment for your application will dictate a number of things regarding your SDN code. Some of these restrictions and capabilities are listed below.
+
+##### Internal SDN Applications
+
+* Internal SDN applications must be written in the native language of the controller, which for ODL will be Java.
+* Internal SDN applications must adhere to the design and execution constraints of the controller, which for the Brocade Vyatta Controller means that they must be MD-SAL applications.
+* Internal SDN applications must execute in the same Java Virtual Machine (OSGi container) as the controller, which means that these types of applications must run locally with the controller.
+* Internal SDN applications can access the Java APIs of the controller and of other MD-SAL applications running inside the controller's OSGi container.
+
+As a result of running inside the OSGi container of the controller, internal SDN applications will generally run faster and with less latency than an external application. For example, if you are building a _reactive_ SDN solution, you will want it to be an internal application.
+
+However, internal SDN applications can implement either reactive or proactive SDN solutions. There is no requirement one way or the other for internal applications.
+
+> **Note:** Although internal SDN applications may use Java APIs for communication with other components running on the controller, it is not required that they do so. For example, during a proof of concept phase, it may be quicker to access other services using their REST APIs, and refactor your code to use the internal Java APIs once the project is well underway.
+
+##### External SDN Applications
+
+* External SDN applications can be written in any language, even scripting languages such as Bash.
+* External SDN applications can be run remotely, i.e. on a different host than the controller.
+* External SDN applications will use the REST API provided by the controller or by other applications providing RESTful access to their services.
+
+As a result of using the REST API for communication, external SDN applications are well-suited for operating as a proactive type of solution. In fact it is generally ill-advised to attempt to create a reactive type of SDN solution which is also an external application.
+
+> **Note:** Since we are only talking about software here, there is nothing to prohibit you from creating an SDN solution which utilizes application components which are both internal and external, if needs demand such a solution. 
+
+---
 #### SDN Application Development
 ---
 
