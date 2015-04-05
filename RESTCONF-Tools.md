@@ -24,8 +24,8 @@ Python helper library for BVC RESTCONF - Base, OpenFlow and NETCONF.
 1. [Install/intro video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/03/01/restconf-app-2.html)
 1. [Github repository](https://github.com/jebpublic/pybvc)
 
-## pySamples
-Python applications for BVC RESTCONF that demonstrate use of pyBVC.
+## pyBvcSamples
+Python example applications for BVC RESTCONF API that demonstrate use of pyBVC.
 
 1. [Install/intro video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/03/01/restconf-app-2.html)
 1. [Github repository](https://github.com/jebpublic/pybvcsamples)
