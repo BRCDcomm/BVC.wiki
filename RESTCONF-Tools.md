@@ -30,7 +30,7 @@ Python applications for BVC RESTCONF that demonstrate use of pyBVC.
 1. install/intro video <here>
 1. Github repository <link>
 
-## Device-specific guidance
+## Device-specific Status
 Because Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
 
 * Complete - the tool is fully up to date for the network device.
