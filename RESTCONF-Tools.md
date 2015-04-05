@@ -1,0 +1,49 @@
+# Tools for writing RESTCONF applications
+
+RESTCONF provides the ability to program your network.  It allows one to create automation scripts or applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
+
+RESTCONF provides a base set of functions for monitoring and management of the Brocade Vyatta Controller as well as the inventory of configured and detected network devices.  In addition it extends this with a well defined set of functions for monitoring and configuring network flows on OpenFlow-capable network devices.  Finally, because NETCONF-capable network devices define their own set of functions, RESTCONF discovers these from the network device and exposes them via RESTCONF.
+
+Tools to help you develop RESTCONF scripts and applications for Brocade Vyatta Controller: 
+## BVC Installation / Upgrade videos.
+Videos demonstrating installation of Brocade Vyatta Controller  
+
+1. Install 1.1.1
+1. Upgrade 1.1.1 to 1.2.0
+
+## POSTMAN collection
+Reference documentation for BVC RESTCONF using Google Chrome PostMan utility. 
+ 
+1. Install/intro video <here>.
+1. BVC 1.1.1 collection
+1. BVC 1.2.0 collection
+
+## pyBVC
+Python helper library for BVC RESTCONF - Base, OpenFlow and NETCONF. 
+ 
+1. install/intro video <here>
+1. Github repository <link>
+
+## pySamples
+Python applications for BVC RESTCONF that demonstrate use of pyBVC.
+
+1. install/intro video <here>
+1. Github repository <link>
+
+## Device-specific guidance
+Because Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
+
+* Complete - the tool is fully up to date for the network device.
+* partial - the tool shows some of the functions supported by the network device but is not comprehensive
+* coming - the tool has no network device specific information but is planned
+
+
+| Device                          | Install | POSTMAN  | pyBVC    | pySample |
+|---------------------------------|---------|----------|----------|----------|
+| Brocade Vyatta Controller 1.1.1 | link    | complete | complete | complete |
+| Brocade Vyatta Controller 1.2.0 | link    | complete | complete | complete |
+| Mininet                         | link    | complete | complete | complete |
+| Brocade Vyatta 5600 vRouter     | coming  | partial  | partial  | partial  |
+| HP 2920                         | link    | coming   | coming   |          |
+
+Send an email requesting specific device: 
