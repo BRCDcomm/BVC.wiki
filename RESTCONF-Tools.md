@@ -1,6 +1,6 @@
 # Tools for writing RESTCONF applications
 
-RESTCONF provides the ability to program your network.  It allows one to create automation scripts or applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
+The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows one to create automation scripts or applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
 
 RESTCONF provides a base set of functions for monitoring and management of the Brocade Vyatta Controller as well as the inventory of configured and detected network devices.  In addition it extends this with a well defined set of functions for monitoring and configuring network flows on OpenFlow-capable network devices.  Finally, because NETCONF-capable network devices define their own set of functions, RESTCONF discovers these from the network device and exposes them via RESTCONF.
 
