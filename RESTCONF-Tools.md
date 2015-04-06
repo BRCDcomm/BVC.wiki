@@ -35,10 +35,10 @@ Because Brocade Vyatta Controller exposes programming interfaces that depend on 
 
 | Device                          | Install                                                                                                                  | POSTMAN  | Language Library Support | Language Sample Support  |
 |---------------------------------|--------------------------------------------------------------------------------------------------------------------------|----------|--------------------------|--------------------------|
-| Brocade Vyatta Controller 1.1.1 | link                                                                                                                     | complete | * pybvc                  | * pybvcsamples           |
-| Brocade Vyatta Controller 1.2.0 | link                                                                                                                     | complete | * pybvc                  | * pybvcsamples           |
-| Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | * pybvc                  | * pybvcsamples           |
-| Brocade Vyatta 5600 vRouter     | coming                                                                                                                   | partial  | * pybvc (partial)        | * pybvcsamples (partial) |
-| HP 2920                         | link                                                                                                                     | coming   | * pybvc (coming)         | coming                   |
+| Brocade Vyatta Controller 1.1.1 | link                                                                                                                     | complete | pybvc                  | pybvcsamples           |
+| Brocade Vyatta Controller 1.2.0 | link                                                                                                                     | complete | pybvc                  | pybvcsamples           |
+| Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | pybvc                  | pybvcsamples           |
+| Brocade Vyatta 5600 vRouter     | coming                                                                                                                   | partial  | pybvc (partial)        | pybvcsamples (partial) |
+| HP 2920                         | link                                                                                                                     | coming   | pybvc (coming)         | coming                   |
 
 Send an email requesting specific device: 
