@@ -2,8 +2,6 @@
 
 The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows one to create automation scripts or applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
 
-RESTCONF provides a base set of functions for monitoring and management of the Brocade Vyatta Controller as well as the inventory of configured and detected network devices.  In addition it extends this with a well defined set of functions for monitoring and configuring network flows on OpenFlow-capable network devices.  Finally, because NETCONF-capable network devices define their own set of functions, RESTCONF discovers these from the network device and exposes them via RESTCONF.
-
 ## BVC Installation / Upgrade videos.
 Videos demonstrating installation of Brocade Vyatta Controller  
 
@@ -17,6 +15,14 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 1. [BVC 1.1.1 collection](https://www.getpostman.com/collections/30ce3a322b46da54c3eb)
 1. [BVC 1.2.0 collection](https://www.getpostman.com/collections/c1cfc91ba7db14690c17)
 
+# Language Support
+This table provides links to language-specific libraries and sample applications that use those.  The library provides helper functions that make programming the BVC in that language easier.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
+
+| Language | Helper Library                                                                                                                                                          | Sample Applications                          |
+|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|
+| Python   | [pybvc intro video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/03/01/restconf-app-2.html) [pybvc github](https://github.com/jebpublic/pybvc) | pybvcsamples intro video pybvcsamples github |
+| Ruby     | <coming>                                                                                                                                                                | <coming>                                     |
+| Perl     | <coming>                                                                                                                                                                | <coming>                                     |
 ## pyBVC
 Python helper library for BVC RESTCONF - Base, OpenFlow and NETCONF. 
  
