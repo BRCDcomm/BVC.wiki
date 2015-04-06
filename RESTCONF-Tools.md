@@ -25,17 +25,6 @@ This table provides links to language-specific libraries and sample applications
 | Perl     | coming                                                                                                               | coming                                             | coming                                                                                                                      |                                                                  |
 
 
-## pyBVC
-Python helper library for BVC RESTCONF - Base, OpenFlow and NETCONF. 
- 
-1. [Install/intro video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/03/01/restconf-app-2.html)
-1. [Github repository](https://github.com/jebpublic/pybvc)
-
-## pyBvcSamples
-Python example applications for BVC RESTCONF API that demonstrate use of pyBVC.
-
-1. [Install/intro video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/03/01/restconf-app-2.html)
-1. [Github repository](https://github.com/jebpublic/pybvcsamples)
 
 ## Device-specific Status
 Because Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
@@ -44,13 +33,12 @@ Because Brocade Vyatta Controller exposes programming interfaces that depend on 
 * partial - the tool shows some of the functions supported by the network device but is not comprehensive
 * coming - the tool has no network device specific information but is planned
 
-
-| Device                          | Install | POSTMAN  | pyBVC    | pySample |
-|---------------------------------|---------|----------|----------|----------|
-| Brocade Vyatta Controller 1.1.1 | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)    | complete | complete | complete |
-| Brocade Vyatta Controller 1.2.0 | link    | complete | complete | complete |
-| Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html)    | complete | complete | complete |
-| Brocade Vyatta 5600 vRouter     | coming  | partial  | partial  | partial  |
-| HP 2920                         | link    | coming   | coming   |          |
+| Device                          | Install                                                                                                                  | POSTMAN  | Language Library Support | Language Sample Support  |
+|---------------------------------|--------------------------------------------------------------------------------------------------------------------------|----------|--------------------------|--------------------------|
+| Brocade Vyatta Controller 1.1.1 | link                                                                                                                     | complete | * pybvc                  | * pybvcsamples           |
+| Brocade Vyatta Controller 1.2.0 | link                                                                                                                     | complete | * pybvc                  | * pybvcsamples           |
+| Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | * pybvc                  | * pybvcsamples           |
+| Brocade Vyatta 5600 vRouter     | coming                                                                                                                   | partial  | * pybvc (partial)        | * pybvcsamples (partial) |
+| HP 2920                         | link                                                                                                                     | coming   | * pybvc (coming)         | coming                   |
 
 Send an email requesting specific device: 
