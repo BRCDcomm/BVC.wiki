@@ -4,7 +4,6 @@ The Brocade Vyatta Controller's RESTCONF API provides the ability to program you
 
 RESTCONF provides a base set of functions for monitoring and management of the Brocade Vyatta Controller as well as the inventory of configured and detected network devices.  In addition it extends this with a well defined set of functions for monitoring and configuring network flows on OpenFlow-capable network devices.  Finally, because NETCONF-capable network devices define their own set of functions, RESTCONF discovers these from the network device and exposes them via RESTCONF.
 
-Tools to help you develop RESTCONF scripts and applications for Brocade Vyatta Controller: 
 ## BVC Installation / Upgrade videos.
 Videos demonstrating installation of Brocade Vyatta Controller  
 
