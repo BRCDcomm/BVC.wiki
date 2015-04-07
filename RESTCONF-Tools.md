@@ -15,7 +15,7 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 | BVC Version | POSTMAN Import URL                                                        |
 |-------------|---------------------------------------------------------------------------|
 | 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb |
-| 2.2.2       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 |
+| 1.2.0       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 |
 
 #### Language Support
 Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development much quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
@@ -29,11 +29,11 @@ Although you can write RESTCONF applications in any programming language, having
 
 
 #### Device-specific Status
-Because Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
+Because the Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
 
-* Complete - the tool is fully up to date for the network device.
-* partial - the tool shows some of the functions supported by the network device but is not comprehensive
-* coming - the tool has no network device specific information but is planned
+* Complete - the tool all the device-specific functions
+* partial - the tool has some device-specific functions but is not comprehensive
+* base - the tool has no device specific support, but base controller functions are available
 
 | Device                          | Install                                                                                                                  | POSTMAN  | Language Library Support | Language Sample Support  |
 |---------------------------------|--------------------------------------------------------------------------------------------------------------------------|----------|--------------------------|--------------------------|
@@ -41,9 +41,9 @@ Because Brocade Vyatta Controller exposes programming interfaces that depend on 
 | Brocade Vyatta Controller 1.2.0 | link                                                                                                                     | complete | pybvc                  | pybvcsamples           |
 | Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | pybvc                  | pybvcsamples           |
 | Brocade Vyatta 5600 vRouter     | coming                                                                                                                   | partial  | pybvc (partial)        | pybvcsamples (partial) |
-| HP 2920                         | link                                                                                                                     | coming   | pybvc (coming)         | pybvcsamples (coming)                   |
-| Brocade MLX                        | coming                                                                                                                     | coming   | pybvc (coming)         | pybvcsamples (coming)                   |
-| Brocade VDX                        | coming                                                                                                                     | coming   | pybvc (coming)         | pybvcsamples (coming)                   |
-| Brocade ICX                        | coming                                                                                                                     | coming   | pybvc (coming)         | pybvcsamples (coming)                   |
+| HP 2920                         | link                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
+| Brocade MLX                        | coming                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
+| Brocade VDX                        | coming                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
+| Brocade ICX                        | coming                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
 
 Send an email requesting specific device: 
