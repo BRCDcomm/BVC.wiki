@@ -14,8 +14,8 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 1. [Install POSTMAN](https://www.youtube.com/watch?v=glDbM7v4qIo)
 1. [Install/Use BVC POSTMAN Collection](https://www.youtube.com/watch?v=iV7G8e6B8zM)
 
-| BVC Version | POSTMAN Import URL                                          | Last Updated |
-|-------------|-------------------------------------------------------------|--------------|
+| BVC Version | POSTMAN Import URL             | Last Updated |
+|-------------|--------------------------------|--------------|
 | 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | March 15, 2015 |
 | 1.2.0       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 | April 7, 2015 |
 
