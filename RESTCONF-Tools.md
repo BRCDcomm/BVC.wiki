@@ -41,9 +41,9 @@ Because the Brocade Vyatta Controller exposes programming interfaces that depend
 | Brocade Vyatta Controller 1.2.0 | link                                                                                                                     | complete | pybvc                  | pybvcsamples           |
 | Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | pybvc                  | pybvcsamples           |
 | Brocade Vyatta 5600 vRouter     | coming                                                                                                                   | partial  | pybvc (partial)        | pybvcsamples (partial) |
-| HP 2920                         | link                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
-| Brocade MLX                        | coming                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
-| Brocade VDX                        | coming                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
-| Brocade ICX                        | coming                                                                                                                     | coming   | pybvc (base)         | pybvcsamples (base)                   |
+| HP 2920                         | link                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
+| Brocade MLX                        | coming                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
+| Brocade VDX                        | coming                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
+| Brocade ICX                        | coming                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
 
 Send an email requesting specific device: 
