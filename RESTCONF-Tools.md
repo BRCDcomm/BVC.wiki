@@ -1,19 +1,19 @@
 The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows one to create automation scripts or applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
 
-### BVC Installation / Upgrade videos.
+#### BVC Installation / Upgrade videos.
 Videos demonstrating installation of Brocade Vyatta Controller  
 
 1. [Install 1.1.1](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)
 1. [Upgrade 1.1.1 to 1.2.0]()
 
-### POSTMAN collection
+#### POSTMAN collection
 Reference documentation for BVC RESTCONF using Google Chrome PostMan utility. 
  
 1. Install/intro video <here>.
 1. [BVC 1.1.1 collection](https://www.getpostman.com/collections/30ce3a322b46da54c3eb)
 1. [BVC 1.2.0 collection](https://www.getpostman.com/collections/c1cfc91ba7db14690c17)
 
-### Language Support
+#### Language Support
 Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development much quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
 
 | Language | Helper Library Intro                                                                                                 | Helper Library Source                              | Sample Applications Intro                                                                                                   | Sample Applications Source                                       |
@@ -24,7 +24,7 @@ Although you can write RESTCONF applications in any programming language, having
 
 
 
-### Device-specific Status
+#### Device-specific Status
 Because Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
 
 * Complete - the tool is fully up to date for the network device.
