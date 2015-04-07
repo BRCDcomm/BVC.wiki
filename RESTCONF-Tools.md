@@ -4,7 +4,7 @@ The Brocade Vyatta Controller's RESTCONF API provides the ability to program you
 Videos demonstrating installation of Brocade Vyatta Controller  
 
 1. [Install 1.1.1](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)
-1. [Upgrade 1.1.1 to 1.2.0]()
+1. [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M)
 
 #### POSTMAN collection
 Reference documentation for BVC RESTCONF using Google Chrome PostMan utility. 
@@ -37,11 +37,11 @@ Because the Brocade Vyatta Controller exposes programming interfaces that depend
 
 | Device                          | Install                                                                                                                  | POSTMAN  | Language Library Support | Language Sample Support  |
 |---------------------------------|--------------------------------------------------------------------------------------------------------------------------|----------|--------------------------|--------------------------|
-| Brocade Vyatta Controller 1.1.1 | link                                                                                                                     | complete | pybvc                  | pybvcsamples           |
-| Brocade Vyatta Controller 1.2.0 | link                                                                                                                     | complete | pybvc                  | pybvcsamples           |
+| Brocade Vyatta Controller 1.1.1 | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)                                                                                                                     | complete | pybvc                  | pybvcsamples           |
+| Brocade Vyatta Controller 1.2.0 | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M)                                                                                                                     | complete | pybvc                  | pybvcsamples           |
 | Mininet                         | [video](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | pybvc                  | pybvcsamples           |
 | Brocade Vyatta 5600 vRouter     | coming                                                                                                                   | partial  | pybvc (partial)        | pybvcsamples (partial) |
-| HP 2920                         | link                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
+| HP 2920                         | [video](https://www.youtube.com/watch?v=_qw--tFSj9E)                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
 | Brocade MLX                        | coming                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
 | Brocade VDX                        | coming                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
 | Brocade ICX                        | coming                                                                                                                     | base   | pybvc (base)         | pybvcsamples (base)                   |
