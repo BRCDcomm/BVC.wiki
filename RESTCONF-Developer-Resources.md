@@ -1,4 +1,4 @@
-The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows one to create automation scripts or applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
+The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows creation of automation scripts/applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
 
 NOTE:  RESTCONF is not suitable for every application and this is why the Brocade Vyatta Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
 
@@ -16,8 +16,8 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 
 | BVC Version | POSTMAN Import URL             | Last Updated |
 |-------------|--------------------------------|--------------|
-| 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | March 15, 2015 |
 | 1.2.0       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 | April 7, 2015 |
+| 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | March 15, 2015|
 
 #### Language Support
 Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
