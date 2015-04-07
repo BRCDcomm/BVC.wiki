@@ -33,7 +33,7 @@ Although you can write RESTCONF applications in any programming language, having
 #### Device-specific Status
 Because the Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
 
-* Complete - the tool all the device-specific functions
+* complete - the tool all the device-specific functions
 * partial - the tool has some device-specific functions but is not comprehensive
 * base - the tool has no device specific support, but base controller functions are available
 
