@@ -9,9 +9,13 @@ Videos demonstrating installation of Brocade Vyatta Controller
 #### POSTMAN collection
 Reference documentation for BVC RESTCONF using Google Chrome PostMan utility. 
  
-1. Install/intro video <here>.
-1. [BVC 1.1.1 collection](https://www.getpostman.com/collections/30ce3a322b46da54c3eb)
-1. [BVC 1.2.0 collection](https://www.getpostman.com/collections/c1cfc91ba7db14690c17)
+1. [Install POSTMAN](https://www.youtube.com/watch?v=glDbM7v4qIo)
+1. [Install/Use BVC POSTMAN Collection](https://www.youtube.com/watch?v=iV7G8e6B8zM)
+
+| BVC Version | POSTMAN Collection                                                        |
+|-------------|---------------------------------------------------------------------------|
+| 1.1.1       | [Collection](https://www.getpostman.com/collections/30ce3a322b46da54c3eb) |
+| 2.2.2       | [Collection](https://www.getpostman.com/collections/c1cfc91ba7db14690c17) |
 
 #### Language Support
 Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development much quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
