@@ -1,6 +1,6 @@
 The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows creation of automation scripts/applications that will monitor, configure and control network flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports the OpenFlow protocol and/or the NETCONF protocol.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
 
-NOTE:  RESTCONF is not suitable for every application and this is why the Brocade Vyatta Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
+> NOTE:  RESTCONF is not suitable for every application and this is why the Brocade Vyatta Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
 
 #### BVC Installation / Upgrade videos.
 Videos demonstrating installation of Brocade Vyatta Controller  
