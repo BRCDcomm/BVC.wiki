@@ -24,11 +24,11 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 #### Language Support
 Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
 
-| Language | Helper Library                                                                                                 | Helper Library Source                              | Sample Applications Intro                                                                                                   | Sample Applications                                       |
+| Language | Helper Library                                                                                                       | Sample Applications                                       |
 |----------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
-| Python   | [pybvc](https://github.com/jebpublic/pybvc) |  |  | [pybvcsamples](https://github.com/jebpublic/pybvcsamples) |
-| Ruby     | coming                                                                                                               | coming                                             | coming                                                                                                                      | coming                                                           |
-| Perl     | coming                                                                                                               | coming                                             | coming                                                                                                                      | coming                                                                 |
+| Python   | [pybvc](https://github.com/jebpublic/pybvc) | [pybvcsamples](https://github.com/jebpublic/pybvcsamples) |
+| Ruby     | coming | coming   |
+| Perl     | coming | coming  |
 
 
 
