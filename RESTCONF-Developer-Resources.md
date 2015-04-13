@@ -5,8 +5,10 @@ The Brocade Vyatta Controller's RESTCONF API provides the ability to program you
 #### BVC Installation / Upgrade videos.
 Videos demonstrating installation of Brocade Vyatta Controller  
 
-1. [Install 1.1.1](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)
-1. [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M)
+| BVC Version | Install        | Upgrade      |
+|-------------|----------------|--------------|
+| 1.2.0       | Coming         | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M) |
+| 1.1.1       | [Install](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) | N/A |
 
 #### POSTMAN collection
 Reference documentation for BVC RESTCONF using Google Chrome PostMan utility. 
