@@ -54,7 +54,7 @@ Because the Brocade Vyatta Controller exposes programming interfaces that depend
 YANG is a definition language that is used by OpenDaylight and Brocade Vyatta Controller to define the external capabilities of all the modules within them.  Therefore, the RESTCONF API is one representation of the underlying YANG definitions.  As a RESTCONF developer you can go pretty far with just understanding the POSTMAN collection and support libraries defined on this page, but if you want a slightly deeper understanding or you wonder how we (or API Explorer) determine the RESTCONF methods then this section will provide you a high level understanding.  
 * [YANG for RESTCONF Developers video](https://www.youtube.com/watch?v=w8i_5FB-Afo)
 
-Although as a RESTCONF developer you don't strictly need to be a YANG expert, if you wish more detailed information about YANG please check:
+As a RESTCONF developer you don't need to be a YANG expert, but if you wish a deeper YANG understanding:
 * [wiki page for YANG](https://github.com/BRCDcomm/BVC/wiki/YANG)
 * [IETF NETCONF Data Modeling Language Documents](https://datatracker.ietf.org/wg/netmod/documents/)
 * [yang-central.org](http://www.yang-central.org)
