@@ -51,8 +51,10 @@ Because the Brocade Vyatta Controller exposes programming interfaces that depend
 | Brocade ICX                        | coming                                                                                                                     | base   | [pybvc](https://github.com/jebpublic/pybvc) (base)         | [pybvcsamples](https://github.com/jebpublic/pybvcsamples) (base)                   |
 
 #### YANG For RESTCONF Developers
-YANG is a definition language that is used by OpenDaylight and Brocade Vyatta Controller to define the external capabilities of all the modules within them.  Therefore, the RESTCONF API is one representation of the underlying YANG definitions.  As a RESTCONF developer you can go pretty far with just understanding the POSTMAN collection and support libraries defined on this page, but if you want a slightly deeper understanding or you wonder how we (or API Explorer) determine the RESTCONF methods then this section will provide you a high level understanding.  For a deeper understanding you will want to go directly to the IETF standards for yang as well as yang-central.org.
-
+YANG is a definition language that is used by OpenDaylight and Brocade Vyatta Controller to define the external capabilities of all the modules within them.  Therefore, the RESTCONF API is one representation of the underlying YANG definitions.  As a RESTCONF developer you can go pretty far with just understanding the POSTMAN collection and support libraries defined on this page, but if you want a slightly deeper understanding or you wonder how we (or API Explorer) determine the RESTCONF methods then this section will provide you a high level understanding.  
 * [YANG for RESTCONF Developers video](https://www.youtube.com/watch?v=w8i_5FB-Afo)
 
-Although as a RESTCONF developer you don't strictly need to be a YANG expert, if you wish more detailed information about YANG please check the [wiki page for YANG](https://github.com/BRCDcomm/BVC/wiki/YANG).
+Although as a RESTCONF developer you don't strictly need to be a YANG expert, if you wish more detailed information about YANG please check:
+* [wiki page for YANG](https://github.com/BRCDcomm/BVC/wiki/YANG)
+* [IETF NETCONF Data Modeling Language Documents](https://datatracker.ietf.org/wg/netmod/documents/)
+* [yang-central.org](www.yang-central.org)
