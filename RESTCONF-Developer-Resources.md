@@ -57,4 +57,4 @@ YANG is a definition language that is used by OpenDaylight and Brocade Vyatta Co
 Although as a RESTCONF developer you don't strictly need to be a YANG expert, if you wish more detailed information about YANG please check:
 * [wiki page for YANG](https://github.com/BRCDcomm/BVC/wiki/YANG)
 * [IETF NETCONF Data Modeling Language Documents](https://datatracker.ietf.org/wg/netmod/documents/)
-* [yang-central.org](www.yang-central.org)
+* [yang-central.org](http://www.yang-central.org)
