@@ -26,7 +26,7 @@ Although you can write RESTCONF applications in any programming language, having
 
 | Language | Helper Library                                                                                                       | Sample Applications                                       |
 |----------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
-| Python   | [pybvc](https://github.com/jebpublic/pybvc) | [pybvcsamples](https://github.com/jebpublic/pybvcsamples) |
+| Python   | [pybvc 1.0.4](https://github.com/jebpublic/pybvc) | [pybvcsamples](https://github.com/jebpublic/pybvcsamples) |
 | Ruby     | coming | coming   |
 | Perl     | coming | coming  |
 
