@@ -16,17 +16,17 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 1. [Install POSTMAN](https://www.youtube.com/watch?v=glDbM7v4qIo)
 1. [Install/Use BVC POSTMAN Collection](https://www.youtube.com/watch?v=iV7G8e6B8zM)
 
-| BVC Version | POSTMAN Import URL             | Last Updated |
+| BVC Version | POSTMAN Import URL             | Updated |
 |-------------|--------------------------------|--------------|
-| 1.2.0       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 | April 7, 2015 |
-| 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | March 15, 2015|
+| 1.2.0       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 | 4/7/15 |
+| 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | 3/15/15 |
 
 #### Language Support
 Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
 
 | Language | Helper Library                                                                                                       | Sample Applications                                       |
 |----------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
-| Python   | [pybvc 1.0.4](https://github.com/jebpublic/pybvc) | [pybvcsamples](https://github.com/jebpublic/pybvcsamples) |
+| Python   | [__pybvc 1.0.4__](https://github.com/jebpublic/pybvc) [updated 4/14/15] | [__pybvcsamples__](https://github.com/jebpublic/pybvcsamples)  [updated 4/14/15]|
 | Ruby     | coming | coming   |
 | Perl     | coming | coming  |
 
