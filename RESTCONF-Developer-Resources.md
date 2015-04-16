@@ -7,7 +7,7 @@ Videos demonstrating installation of Brocade Vyatta Controller
 
 | BVC Ver. | Install        | Upgrade      |
 |-------|--------------|-----------|
-| 1.2.0       | Coming         | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M) |
+| 1.2.0       | [Install](https://www.youtube.com/watch?v=blfWoIiMqb0)  | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M) |
 | 1.1.1       | [Install](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) | N/A |
 
 #### POSTMAN collection
