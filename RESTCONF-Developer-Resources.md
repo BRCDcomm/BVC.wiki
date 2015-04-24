@@ -18,7 +18,7 @@ Reference documentation for BVC RESTCONF using Google Chrome PostMan utility.
 
 | BVC Ver. | POSTMAN Import URL             | Updated |
 |-------|--------------------------------|----------|
-| 1.2.0       | https://www.getpostman.com/collections/c1cfc91ba7db14690c17 | 4/7/15 |
+| 1.2.0       | https://www.getpostman.com/collections/278001617a4545942615 | 4/24/15 |
 | 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | 3/15/15 |
 
 #### Language Support
