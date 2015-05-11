@@ -1,4 +1,4 @@
-The Brocade Vyatta Controller is software that will operate within a virtual machine and support applications specific to your institution.  As such, there will be operations duties associated with the setup, monitoring and maintenance of the controller and its associated applications.  This page gathers together videos and tools that may be helpful to you as you build out more and more complex controller environments.
+The Brocade Vyatta Controller is software that will operate within a virtual machine and support applications specific to your institution.  As such, there will be operations duties associated with the setup, monitoring and maintenance of the controller and its associated applications.  This page gathers together videos and tools that may be helpful to you as you build out your controller environments.
 
 
 #### BVC Dockerization / Installation / Upgrade videos.
