@@ -7,8 +7,9 @@ Videos demonstrating installation of Brocade Vyatta Controller
 
 | BVC Ver. | Dockerize | Install        | Upgrade      |
 |-------|-------------|--------------|-----------|
-| 1.3.0       | [Docker](https://www.youtube.com/watch?v=2qnWR0LshUs) |   |   |
-| 1.2.0       | [Docker](https://www.youtube.com/watch?v=vlLSupFMh1k) | [Install via script](https://www.youtube.com/watch?v=blfWoIiMqb0)  | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M) |
+| 1.3.0       | [Docker](https://www.youtube.com/watch?v=2qnWR0LshUs) | [Install via script](https://www.youtube.com/watch?v=blfWoIiMqb0)  |   |
+|             |       | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) |  |
+| 1.2.0       | [Docker](https://www.youtube.com/watch?v=vlLSupFMh1k) | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)   | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M) |
 | 1.1.1       | N/A           | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) | N/A |
 
 #### POSTMAN collection
