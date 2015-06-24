@@ -1,26 +1,26 @@
-### Welcome to the Brocade Vyatta Controller developer wiki!
+### Welcome to the Brocade SDN Controller developer wiki!
 
-Welcome to a repository of helpful information regarding the Brocade Vyatta Controller, and more specifically, regarding writing SDN applications that exercise the functionality of the controller. In this wiki you will find:
+Welcome to a repository of helpful information regarding the Brocade SDN Controller, and more specifically, regarding writing SDN applications that exercise the functionality of the controller. In this wiki you will find:
 * Links to important sources of information for grabbing the controller code and documentation, as well as external links to other information regarding developing SDN applications on OpenDaylight in general.
 * Wiki pages with information regarding SDN application development, such as SDN application design, understanding MD-SAL, understanding YANG, and other topics of interest.
 
 ---
 #### Important Links
 ---
-The following links will be helpful in getting started with SDN application development on the Brocade Vyatta Controller:
+The following links will be helpful in getting started with SDN application development on the Brocade SDN Controller:
 
-##### Brocade Vyatta Controller Software Downloads
+##### Brocade SDN Controller Software Downloads
 
 > **Note:** Either of these links will take you to the place where you can download the controller code. The Store displays other interesting products and solutions, some of which can also be obtained on a free trial basis.
 
 | Location | Link |
 | --- | --- |
-| Brocade Vyatta Controller Promotional Site | [Form: Free Brocade Vyatta Controller Trial](http://www.brocade.com/forms/jsp/vyatta-controller/index.jsp?src=SM&lsd=TW&lst=Organic&cn=SDN-GDG-15Q1-EVAL-Vyatta-Controller&cid=github_wiki) |
-| Brocade Store | [Store: Free Brocade Vyatta Controller Trial](https://store.brocade.com/store/catalog) |
+| Brocade SDN Controller Promotional Site | [Form: Free Brocade SDN Controller Trial](http://www.brocade.com/forms/jsp/vyatta-controller/index.jsp?src=SM&lsd=TW&lst=Organic&cn=SDN-GDG-15Q1-EVAL-Vyatta-Controller&cid=github_wiki) |
+| Brocade Store | [Store: Free Brocade SDN Controller Trial](https://store.brocade.com/store/catalog) |
 
 _For the controller code above, there is a one-year free trial license, and 60 days of free support. For the "community" version, please visit [the OpenDaylight software page](http://www.opendaylight.org/software)._
 
-##### Brocade Vyatta Controller Documentation
+##### Brocade SDN Controller Documentation
 
 Documentation comes along with the Free Trial listed above. However, if you want or need the documentation only, you can grab it from our repository by using the links below.
 
@@ -28,9 +28,9 @@ Documentation comes along with the Free Trial listed above. However, if you want
 
 | Document | Link |
 | --- | --- |
-| Brocade Vyatta Controller Quick Start Guide | [bvc-1.1.1-quick-start-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-quick-start-guide.pdf) |
-| Brocade Vyatta Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
-| Brocade Vyatta Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
+| Brocade SDN Controller Quick Start Guide | [bvc-1.1.1-quick-start-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-quick-start-guide.pdf) |
+| Brocade SDN Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
+| Brocade SDN Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
 
 ##### Brocade Developer Community
 
@@ -39,13 +39,13 @@ Stay connected to the growing community of Brocade developers and contributors. 
 
 | [DevNet Home](http://community.brocade.com/devnet) | [Community Discussions](http://community.brocade.com/t5/Discuss/ct-p/Discuss) | [Community Home](http://community.brocade.com/) |
  
-##### Check out our Brocade Vyatta Controller Blog!
+##### Check out our Brocade SDN Controller Blog!
 
-For up-to-date blog entries about various topics surrounding the Brocade Vyatta Controller and also SDN in general, check out our blog.
+For up-to-date blog entries about various topics surrounding the Brocade SDN Controller and also SDN in general, check out our blog.
 
 | Media | Title |
 | --- | --- |
-| Blog | [Writing SDN Applications with the Brocade Vyatta Controller](http://brcdcomm.github.io/BVC/) |
+| Blog | [Writing SDN Applications with the Brocade SDN Controller](http://brcdcomm.github.io/BVC/) |
 
 ---
 #### Tutorials on Writing SDN Applications
@@ -65,7 +65,7 @@ In this Wiki we have also provided a number of pages of our own, to help develop
 | [REST App Development](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) | _How to build an application using REST APIs_ |
 | [RESTCONF Developer Resources](https://github.com/BRCDcomm/BVC/wiki/RESTCONF-Developer-Resources) | _Videos and tools to help develop RESTCONF (REST API) applications_ |
 
-As mentioned, over time we will be adding more pages with more information related to developing SDN applications on the Brocade Vyatta Controller. Some topics to look for:
+As mentioned, over time we will be adding more pages with more information related to developing SDN applications on the Brocade SDN Controller. Some topics to look for:
 
 * Sample applications: Hello world, hello device, hello flows, hello complete application
 * Testing applications: Testing methodologies, SDN considerations, network emulators, testing for scale
@@ -76,9 +76,9 @@ As mentioned, over time we will be adding more pages with more information relat
 
 ##### Helpful Opendaylight Wiki Pages
 
-As you no doubt are aware, the Brocade Vyatta Controller is based upon OpenDaylight, and most applications which are written for ODL will run on the controller as well. Consequently, information regarding developing SDN applications on ODL is relevant for developing applications on the controller. Exploring the ODL wiki pages is somewhat hit and miss regarding finding good information. Below we list some of the more pages which have been made available within the ODL wiki.
+As you no doubt are aware, the Brocade SDN Controller is based upon OpenDaylight, and most applications which are written for ODL will run on the controller as well. Consequently, information regarding developing SDN applications on ODL is relevant for developing applications on the controller. Exploring the ODL wiki pages is somewhat hit and miss regarding finding good information. Below we list some of the more pages which have been made available within the ODL wiki.
 
-> **Note:** These ODL tutorials should be used for reference and information-gathering; certain aspects such as controller packaging have been made simpler with the Brocade Vyatta Controller, and thus may differ somewhat.
+> **Note:** These ODL tutorials should be used for reference and information-gathering; certain aspects such as controller packaging have been made simpler with the Brocade SDN Controller, and thus may differ somewhat.
 
 | ODL Development Topic | ODL Wiki Link |
 | --- | --- |
@@ -101,4 +101,4 @@ These web sites have some helpful tutorials and articles on various aspects of d
 #### Conclusion
 ---
 
-This home page for the Brocade Vyatta Controller wiki has provided information such as helpful links to code, documentation, and internal and external tutorials and articles on developing SDN applications. Enjoy your experience with the Brocade Vyatta Controller!
+This home page for the Brocade SDN Controller wiki has provided information such as helpful links to code, documentation, and internal and external tutorials and articles on developing SDN applications. Enjoy your experience with the Brocade SDN Controller!
