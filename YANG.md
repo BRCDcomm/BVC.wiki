@@ -1,6 +1,6 @@
 ### The Yin of YANG
 
-"What's up with YANG" you may be asking yourself? This page will attempt to answer some of your questions about this topic. On this page you will learn about why we needed YANG in the first place, what YANG is, and how the Brocade Vyatta Controller and ODL use YANG for developing SDN applications.
+"What's up with YANG" you may be asking yourself? This page will attempt to answer some of your questions about this topic. On this page you will learn about why we needed YANG in the first place, what YANG is, and how the Brocade SDN Controller and ODL use YANG for developing SDN applications.
 
 ---
 #### Why YANG?
@@ -78,10 +78,10 @@ module acme-system {
 
 
 ---
-#### How do the Brocade Vyatta Controller (and ODL) use YANG?
+#### How do the Brocade SDN Controller (and ODL) use YANG?
 ---
 
-If you are looking for something a little closer to home - home being ODL and the Brocade Vyatta Controller - there are some examples available of the use of YANG in defining MD-SAL applications. The following lists the major examples of YANG definitions for MD-SAL applications:
+If you are looking for something a little closer to home - home being ODL and the Brocade SDN Controller - there are some examples available of the use of YANG in defining MD-SAL applications. The following lists the major examples of YANG definitions for MD-SAL applications:
 
 | Application | Description |
 | --- | --- |
@@ -94,10 +94,10 @@ If you have gone through the page in this wiki on MD-SAL, you understand that yo
 * Provider: provider/src/main/yang/task-provider-impl.yang
 * Consumer: consumer/src/main/yang/task-consumer-impl.yang
 
-Examining these auto-generated YANG files for your MD-SAL application will give you an idea of how it is used in the definition and creation of model-based applications in ODL and the Brocade Vyatta Controller.
+Examining these auto-generated YANG files for your MD-SAL application will give you an idea of how it is used in the definition and creation of model-based applications in ODL and the Brocade SDN Controller.
 
 ---
 #### Conclusion
 ---
 
-Clearly YANG is fundamental to the definition of MD-SAL applications. We have seen why it exists, what it is all about, and how it is used by ODL and by the Brocade Vyatta Controller. Hopefully this background will assist you as you embark on the journey of developing SDN applications on the Brocade Vyatta Controller.
+Clearly YANG is fundamental to the definition of MD-SAL applications. We have seen why it exists, what it is all about, and how it is used by ODL and by the Brocade SDN Controller. Hopefully this background will assist you as you embark on the journey of developing SDN applications on the Brocade SDN Controller.
