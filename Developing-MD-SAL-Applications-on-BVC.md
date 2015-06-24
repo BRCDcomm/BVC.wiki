@@ -20,7 +20,7 @@ As shown in the diagram, the process is as follows:
 
 * **Build:** Run "mvn clean install" to build your application, thus pulling together model and code artifacts, and building your application based on the definition of your "feature". The good news is that the archetype will have created most of the functionality required for this "build" step - all you will need to do is run the Maven command listed above.
 
-* **Install:** Install your application into the appropriate location within your controller installation. For the Brocade Vyatta Controller, the installation process involves unzipping the file created by the "build" step above, and placing it into the controller's directory. After which you will run the "install" script to actually install your application into the controller.
+* **Install:** Install your application into the appropriate location within your controller installation. For the Brocade SDN Controller, the installation process involves unzipping the file created by the "build" step above, and placing it into the controller's directory. After which you will run the "install" script to actually install your application into the controller.
 
 * **Test:** Exercise the functionality of your application within the controller, testing to make sure it is working as desired. Testing an SDN application will often require analysis of log files, and/or remote debugging via an Interactive Development Environment such as Eclipse.
 
@@ -131,7 +131,7 @@ The point here is that within your "model" project, these MD-SAL build tools aut
 #### Code
 ---
 
-The code you will be modifying, if using the Brocade Vyatta Controller archetype, will be located in your "provider" project. The following figure shows the "whitelist.provider" project, and the packages it creates:
+The code you will be modifying, if using the Brocade SDN Controller archetype, will be located in your "provider" project. The following figure shows the "whitelist.provider" project, and the packages it creates:
 
 ![provider packages](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/provider-eclipse-packages.PNG)
 
@@ -207,7 +207,7 @@ Next you must configure your IDE for remote debugging. For example, in Eclipse y
         Host: localhost
         Port: 5005
 
-The most important item above is to specify the debug port, which for the Brocade Vyatta Controller is 5005. Once this is set up, you will be able to set breakpoints, stop execution, step through code, etc., as you would when debugging a general application.
+The most important item above is to specify the debug port, which for the Brocade SDN Controller is 5005. Once this is set up, you will be able to set breakpoints, stop execution, step through code, etc., as you would when debugging a general application.
 
 ---
 #### Conclusion
