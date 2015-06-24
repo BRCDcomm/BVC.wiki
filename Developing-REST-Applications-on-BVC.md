@@ -4,13 +4,13 @@ If you've been following along in the other wiki pages such as [SDN Applications
 
 We also discussed the different SDN application execution environments. _Internal_ SDN applications execute inside the OSGi container of the controller. In the OpenDaylight case, internal applications must be written in Java and must operate in the MD-SAL environment. On the other hand, _external_ applications can be written in any language you prefer, and execute outside of the controller's OSGi environment - they can even run on remote hosts or separate virtual machines.
 
-The REST APIs for OpenDaylight (and hence for the Brocade Vyatta Controller) are well suited for writing _proactive_, _external_ applications. In this page we will be examining guidelines and instructions for writing these types of SDN applications.
+The REST APIs for OpenDaylight (and hence for the Brocade SDN Controller) are well suited for writing _proactive_, _external_ applications. In this page we will be examining guidelines and instructions for writing these types of SDN applications.
 
 ---
 ### OpenDaylight REST APIs
 ---
 
-The best way to examine the REST APIs that are available for the Brocade Vyatta Controller is via the user interface provided at what is sometimes called the "apidoc/explorer" user interface. This is accessed by opening a browser and pointing it at **http://<ip-address>:8181/apidoc/explorer/index.html**. This URL will display a page that looks something like this:
+The best way to examine the REST APIs that are available for the Brocade SDN Controller is via the user interface provided at what is sometimes called the "apidoc/explorer" user interface. This is accessed by opening a browser and pointing it at **http://<ip-address>:8181/apidoc/explorer/index.html**. This URL will display a page that looks something like this:
 
 ![apidoc main](https://raw.githubusercontent.com/BRCDcomm/BVC/master/images/apidoc-main.PNG)
 
@@ -36,7 +36,7 @@ Writing an SDN application using the REST API is far simpler than writing an app
 
 With this overview, let's dig into each of these areas. We will consider writing an SDN application using RESTful APIs using Python, since it seems to be one of the most popular languages for both "programmers" and "non-programmers" alike. The same principles will apply whether you are using Python, PERL, Ruby, Bash, or other languages.
 
-> **Note:** Videos and code for performing all the tasks listed below can be found in various places in the Brocade Vyatta Controller Blog and at this GitHub site. The blog can be found [here](http://brcdcomm.github.io/BVC/). The code will soon be posted to this GitHub, check the main GitHub site [here](https://github.com/BRCDcomm/BVC) for availability.
+> **Note:** Videos and code for performing all the tasks listed below can be found in various places in the Brocade SDN Controller Blog and at this GitHub site. The blog can be found [here](http://brcdcomm.github.io/BVC/). The code will soon be posted to this GitHub, check the main GitHub site [here](https://github.com/BRCDcomm/BVC) for availability.
 
 ---
 #### HTTP Requests
@@ -207,7 +207,7 @@ Once you have this data, you can set about performing the device control that is
 
 When your application knows how to communicate with the controller's REST API via your HTTP library, knows how to listen for events from the controller, and is able to read the network inventory and other information from the model, at some point it will be time to communicate your wishes to the devices in the network.
 
-Communication with devices through the Brocade Vyatta Controller will take one of two forms:
+Communication with devices through the Brocade SDN Controller will take one of two forms:
 
 * **Openflow:** If using Openflow, you will be setting flows on your devices, giving you great control of forwarding and policy behavior, but the high level of granularity comes at a cost, requiring more work for setting all behaviors desired on the device.
 
@@ -219,6 +219,6 @@ Going into all details of communicating these settings is beyond the scope of th
 #### Conclusion
 ---
 
-We have discussed the main skills you will require for writing proactive, external SDN applications using the REST APIs available on the Brocade Vyatta Controller. These skills include knowing how to make HTTP requests, how to register listeners for events from the controller, and how to read the model data from the controller. Lastly we provided advice and pointers to assist you in performing device communication using Openflow or NETCONF.
+We have discussed the main skills you will require for writing proactive, external SDN applications using the REST APIs available on the Brocade SDN Controller. These skills include knowing how to make HTTP requests, how to register listeners for events from the controller, and how to read the model data from the controller. Lastly we provided advice and pointers to assist you in performing device communication using Openflow or NETCONF.
 
 Hopefully, armed with this information here and at other sites like the videos on our blog, you will be up and writing RESTful SDN application in no time.
