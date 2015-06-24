@@ -1,9 +1,9 @@
-The Brocade Vyatta Controller's RESTCONF API provides the ability to program your network.  It allows creation of automation scripts/applications that will monitor and edit both network equipment configuration as well as rules to control packet flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports one or more of the following protols: OpenFlow, NETCONF.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
+The Brocade SDN Controller's RESTCONF API provides the ability to program your network.  It allows creation of automation scripts/applications that will monitor and edit both network equipment configuration as well as rules to control packet flow within your network.  It supports programming heterogenous network devices from different vendors as long as the device supports one or more of the following protols: OpenFlow, NETCONF.  You can use the RESTCONF API with any programming/scripting language that allows making HTTP requests and receiving HTTP responses.
 
-> NOTE:  RESTCONF is not suitable for every application and this is why the Brocade Vyatta Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
+> NOTE:  RESTCONF is not suitable for every application and this is why the Brocade SDN Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
 
 #### BVC Installation / Upgrade videos.
-Videos demonstrating installation of Brocade Vyatta Controller  
+Videos demonstrating installation of Brocade SDN Controller  
 
 | BVC Ver. | Dockerize | Install        | Upgrade      |
 |-------|-------------|--------------|-----------|
@@ -35,7 +35,7 @@ Although you can write RESTCONF applications in any programming language, having
 
 
 #### Device-specific Status
-Because the Brocade Vyatta Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
+Because the Brocade SDN Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
 
 * complete - the tool has all the device-specific functions
 * partial - the tool has some device-specific functions but is not comprehensive
@@ -52,7 +52,7 @@ Because the Brocade Vyatta Controller exposes programming interfaces that depend
 | Brocade ICX        | OpenFlow  NETCONF | coming                                                                                                                     | base   | [pybvc](https://github.com/brcdcomm/pybvc), [rubybvc](https://github.com/brcdcomm/rubybvc)                   | [pybvcsamples](https://github.com/brcdcomm/pybvcsamples),   [rubybvcsamples](https://github.com/brcdcomm/rubybvcsamples)         |
 
 #### YANG For RESTCONF Developers
-YANG is a definition language that is used by OpenDaylight and Brocade Vyatta Controller to define the external capabilities of all the modules within them.  Therefore, the RESTCONF API is one representation of the underlying YANG definitions.  As a RESTCONF developer you can go pretty far with just understanding the POSTMAN collection and support libraries defined on this page, but if you want a slightly deeper understanding or you wonder how we (or API Explorer) determine the RESTCONF methods then this section will provide you a high level understanding.  
+YANG is a definition language that is used by OpenDaylight and Brocade SDN Controller to define the external capabilities of all the modules within them.  Therefore, the RESTCONF API is one representation of the underlying YANG definitions.  As a RESTCONF developer you can go pretty far with just understanding the POSTMAN collection and support libraries defined on this page, but if you want a slightly deeper understanding or you wonder how we (or API Explorer) determine the RESTCONF methods then this section will provide you a high level understanding.  
 * [YANG for RESTCONF Developers video](https://www.youtube.com/watch?v=w8i_5FB-Afo)
 
 As a RESTCONF developer you don't need to be a YANG expert, but if you wish a deeper YANG understanding:
