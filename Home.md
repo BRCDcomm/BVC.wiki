@@ -18,7 +18,7 @@ The following links will be helpful in getting started with SDN application deve
 | Brocade SDN Controller Promotional Site | [Form: Free Brocade SDN Controller Trial](http://www.brocade.com/forms/jsp/vyatta-controller/index.jsp?src=SM&lsd=TW&lst=Organic&cn=SDN-GDG-15Q1-EVAL-Vyatta-Controller&cid=github_wiki) |
 | Brocade Store | [Store: Free Brocade SDN Controller Trial](https://store.brocade.com/store/catalog) |
 
-_For the controller code above, there is a one-year free trial license, and 60 days of free support. For the "community" version, please visit [the OpenDaylight software page](http://www.opendaylight.org/software)._
+_For the controller code above, there is a one-year free trial license, and 60 days of free support. For the "community" version, please visit [the OpenDaylight software page](https://www.opendaylight.org/downloads)._
 
 ##### Brocade SDN Controller Documentation
 
