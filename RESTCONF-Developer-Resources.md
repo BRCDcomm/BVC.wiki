@@ -13,7 +13,7 @@ Videos demonstrating installation of Brocade SDN Controller
 | 1.1.1       | N/A           | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) | N/A |
 
 #### POSTMAN collection
-Reference documentation for BSC RESTCONF using Google Chrome PostMan utility. 
+Reference documentation for Brocade SDN Controller RESTCONF using Google Chrome PostMan utility. 
  
 1. [Install POSTMAN](https://www.youtube.com/watch?v=glDbM7v4qIo)
 1. [Install/Use BSC POSTMAN Collection](https://www.youtube.com/watch?v=iV7G8e6B8zM)
