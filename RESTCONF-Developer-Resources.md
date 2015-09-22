@@ -2,10 +2,10 @@ The Brocade SDN Controller's RESTCONF API provides the ability to program your n
 
 > NOTE:  RESTCONF is not suitable for every application and this is why the Brocade SDN Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
 
-#### BVC Installation / Upgrade videos.
+#### BSC Installation / Upgrade videos.
 Videos demonstrating installation of Brocade SDN Controller  
 
-| BVC Ver. | Dockerize | Install        | Upgrade      |
+| BSC Ver. | Dockerize | Install        | Upgrade      |
 |-------|-------------|--------------|-----------|
 | 2.0.1    |  | [manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/09/22/install-bsc-2.html)  |   |
 | 1.3.0       | [Docker](https://www.youtube.com/watch?v=2qnWR0LshUs) | [Install via script](https://www.youtube.com/watch?v=blfWoIiMqb0) or [manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)  |   |
@@ -13,19 +13,19 @@ Videos demonstrating installation of Brocade SDN Controller
 | 1.1.1       | N/A           | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) | N/A |
 
 #### POSTMAN collection
-Reference documentation for BVC RESTCONF using Google Chrome PostMan utility. 
+Reference documentation for BSC RESTCONF using Google Chrome PostMan utility. 
  
 1. [Install POSTMAN](https://www.youtube.com/watch?v=glDbM7v4qIo)
-1. [Install/Use BVC POSTMAN Collection](https://www.youtube.com/watch?v=iV7G8e6B8zM)
+1. [Install/Use BSC POSTMAN Collection](https://www.youtube.com/watch?v=iV7G8e6B8zM)
 
-| BVC Ver. | POSTMAN Import URL             | Updated |
+| BSC Ver. | POSTMAN Import URL             | Updated |
 |-------|--------------------------------|----------|
 | 1.3.0       | https://www.getpostman.com/collections/bb0e8011b6539f431149 | 5/20/15 |
 | 1.2.0       | https://www.getpostman.com/collections/278001617a4545942615 | 5/12/15 |
 | 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | 3/15/15 |
 
 #### Language Support
-Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BVC is capable of as well as providing sample code you can borrow for your own applications.
+Although you can write RESTCONF applications in any programming language, having a language-specific support library can make your development quicker and your programs smaller.  This table provides links to language-specific libraries and sample applications that use those.  The sample applications provide examples of what BSC is capable of as well as providing sample code you can borrow for your own applications.
 
 | Language | Helper Library                                                                                                       | Sample Applications                                       |
 |----------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|
@@ -36,13 +36,13 @@ Although you can write RESTCONF applications in any programming language, having
 
 
 #### Device-specific Status
-Because the Brocade SDN Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of BVC.  Support level is one of the following:
+Because the Brocade SDN Controller exposes programming interfaces that depend on the underlying support of the network device it is important to be able to understand what is and is-not supported for each network device you will program.  This section captures the status of the tools for each specific device, including the base set of functions for each version of Brocade SDN Controller.  Support level is one of the following:
 
 * complete - the tool has all the device-specific functions
 * partial - the tool has some device-specific functions but is not comprehensive
 * base - the tool has no device specific support, but base controller functions are available
 
-| Device                          | BVC Connect | Install                                                                                                                  | POSTMAN, Library Support level  | Language Library Support | Language Sample Support  |
+| Device                          | BSC Connect | Install                                                                                                                  | POSTMAN, Library Support level  | Language Library Support | Language Sample Support  |
 |---------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------|----------|--------------------------|--------------------------|
 | Brocade Vyatta Controller 1.3.0 | N/A | [Docker](https://www.youtube.com/watch?v=2qnWR0LshUs), [Install via script](https://www.youtube.com/watch?v=blfWoIiMqb0) or [manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)                                                                                                                     | complete | [pybvc](https://github.com/brcdcomm/pybvc), [rubybvc](https://github.com/brcdcomm/rubybvc), [perlbsc](https://github.com/brcdcomm/perlbsc)                    | [pybvcsamples](https://github.com/brcdcomm/pybvcsamples),   [rubybvcsamples](https://github.com/brcdcomm/rubybvcsamples),   [perlbscamples](https://github.com/brcdcomm/perlbscsamples)         |
 | Mininet                         | OpenFlow | [Install](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/28/install-connect-mininet-to-bvc.html) | complete | [pybvc](https://github.com/brcdcomm/pybvc), [rubybvc](https://github.com/brcdcomm/rubybvc), [perlbsc](https://github.com/brcdcomm/perlbsc)                    | [pybvcsamples](https://github.com/brcdcomm/pybvcsamples),   [rubybvcsamples](https://github.com/brcdcomm/rubybvcsamples),   [perlbscamples](https://github.com/brcdcomm/perlbscsamples)         |
