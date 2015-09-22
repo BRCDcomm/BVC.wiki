@@ -7,7 +7,7 @@ Videos demonstrating installation of Brocade SDN Controller
 
 | BSC Ver. | Dockerize | Install        | Upgrade      |
 |-------|-------------|--------------|-----------|
-| 2.0.1    |  | [manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/09/22/install-bsc-2.html)  |   |
+| 2.0.1    |  | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/09/22/install-bsc-2.html)  |   |
 | 1.3.0       | [Docker](https://www.youtube.com/watch?v=2qnWR0LshUs) | [Install via script](https://www.youtube.com/watch?v=blfWoIiMqb0) or [manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)  |   |
 | 1.2.0       | [Docker](https://www.youtube.com/watch?v=vlLSupFMh1k) | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html)   | [Upgrade 1.1.1 to 1.2.0](https://www.youtube.com/watch?v=WkFiClu7c_M) |
 | 1.1.1       | N/A           | [Install manually](http://brcdcomm.github.io/BVC/jekyll/update/devops/netdev/appdev/2015/01/19/install-brocade-vyatta-controller.html) | N/A |
