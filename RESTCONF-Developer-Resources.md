@@ -2,7 +2,7 @@ The Brocade SDN Controller's RESTCONF API provides the ability to program your n
 
 > NOTE:  RESTCONF is not suitable for every application and this is why the Brocade SDN Controller also supports the Java MD-SAL interface.  To understand RESTCONF interface relative to MD-SAL check out this [discussion](https://github.com/BRCDcomm/BVC/wiki/Developing-REST-Applications-on-BVC) and also the [MD-SAL app development page](https://github.com/BRCDcomm/BVC/wiki/Developing-MD-SAL-Applications-on-BVC) 
 
-#### BSC Installation / Upgrade videos.
+#### Brocade SDN Controller Installation / Upgrade videos.
 Videos demonstrating installation of Brocade SDN Controller  
 
 | BSC Ver. | Dockerize | Install        | Upgrade      |
