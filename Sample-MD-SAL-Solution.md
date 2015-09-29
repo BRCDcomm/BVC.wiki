@@ -10,7 +10,7 @@ In order to provide information on what you will need to do in order to create y
 
 First a bit of background. The idea of the Whitelist sample solution is to provide a mechanism for allowing certain types of traffic, and disallowing all others. Hence the idea of a "Whitelist".
 
-Our application is extremely basic - it simply takes two lists, "netuser" and "whitelist", each of which is a list of IP addresses. The solution allows communication between those two sets of IP addresses. Our Whitelist solution is actually the two individual applications: Whitelist and Netuser. The solution operates on a real network of Openflow-supporting devices. And it makes use of other MD-SAL applications - Brocade's "Path Explorer" in this case - thus demonstrating some of the power of building applications in an MD-SAL environment.
+Our application is extremely basic - it simply takes two lists, "netuser" and "whitelist", each of which is a list of IP addresses. The solution allows communication between those two sets of IP addresses. Our Whitelist solution is actually the two individual applications: Whitelist and Netuser. The solution operates on a real network of Openflow-supporting devices. And it makes use of other MD-SAL applications - Brocade's "Path Explorer" (renamed to "Topology Manager" in Brocade SDN Controller 2.0) in this case - thus demonstrating some of the power of building applications in an MD-SAL environment.
 
 Here is a picture of the solution, to get us started:
 
