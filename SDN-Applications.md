@@ -89,7 +89,7 @@ Developing your application on an SDN controller will ultimately come down to th
 
 | Type of API | API |
 | --- | --- |
-| REST | [OpenDaylight RESTCONF API Explorer](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Restconf_API_Explorer) |
+| REST | [OpenDaylight RESTCONF API Explorer](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Restconf_API_Explorer) and [[Brocade Wiki RESTCONF Developer Resources|RESTCONF-Developer-Resources]]|
 | Java | OpenDaylight Java API Javadocs*
 
 > (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail.
