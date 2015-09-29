@@ -28,9 +28,11 @@ Documentation comes along with the Free Trial listed above. However, if you want
 
 | Document | Link |
 | --- | --- |
-| Brocade SDN Controller Quick Start Guide | [bvc-1.1.1-quick-start-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-quick-start-guide.pdf) |
-| Brocade SDN Controller User Guide | [bvc-1.1.1-user-guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-user-guide.pdf) |
-| Brocade SDN Controller Release Notes | [bvc-1.1.1-release-notes.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/bvc-1.1.1-release-notes.pdf) |
+| Brocade SDN Controller Quick Start Guide | [SDN-Controller-2.0.1-Quick-Start.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/SDN-Controller-2.0.1-Quick-Start.pdf) |
+| Brocade SDN Controller User Guide | [SDN-Controller-2.0.1-User-Guide.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/SDN-Controller-2.0.1-User-Guide.pdf) |
+| Brocade SDN Controller Compatibility Matrix | [SDN-Controller-2.0.1-Compatibility-Matrix.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/SDN-Controller-2.0.1-Compatibility-Matrix.pdf) |
+| Brocade SDN Controller OpenStack Integration | [SDN-Controller-2.0.1-OpenStack-Integration.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/SDN-Controller-2.0.1-OpenStack-Integration.pdf) |
+| Brocade SDN Controller Software Installation | [SDN-Controller-2.0.1-Software-Installation.pdf](https://github.com/BRCDcomm/BVC/blob/master/docs/SDN-Controller-2.0.1-Software-Installation.pdf) |
 
 ##### Brocade Developer Community
 
@@ -39,7 +41,7 @@ Stay connected to the growing community of Brocade developers and contributors. 
 
 | [DevNet Home](http://community.brocade.com/devnet) | [Community Discussions](http://community.brocade.com/t5/Discuss/ct-p/Discuss) | [Community Home](http://community.brocade.com/) |
  
-##### Check out our Brocade SDN Controller Blog!
+##### Check out the Brocade SDN Controller Blog!
 
 For up-to-date blog entries about various topics surrounding the Brocade SDN Controller and also SDN in general, check out our blog.
 
@@ -85,8 +87,6 @@ As you no doubt are aware, the Brocade SDN Controller is based upon OpenDaylight
 | ODL Tutorials | [Home page for new tutorials for developing on ODL](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project) |
 | Karaf and POMs | [Tutorial on ODL's use of Karaf and POMs](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch0) |
 | Provider Basics | [Tutorial on MD-SAL providers in an ODL application](https://wiki.opendaylight.org/view/Controller_Core_Functionality_Tutorials:Tutorials:Starting_A_Project:ch1) |
-| Toaster Step-by-Step | [Tutorial on using YANG and MD-SAL to implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
-| Toaster Tutorial | [A different tutorial on using YANG and MD-SAL to implement a Toaster model](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
 | MD-SAL FAQ | [Frequently asked questions regarding MD-SAL](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:FAQ) |
 | Karaf Step-by-Step | [Tutorial on using to use Karaf with ODL](https://wiki.opendaylight.org/view/Karaf:Step_by_Step_Guide) |
 
@@ -94,8 +94,8 @@ As you no doubt are aware, the Brocade SDN Controller is based upon OpenDaylight
 
 These web sites have some helpful tutorials and articles on various aspects of developing SDN applications, which may be of use to you as you build your SDN solution.
 
-* [SDNHub](www.sdnhub.org): Tutorials on Openflow, OpenDaylight
-* [SDNTutorials](www.sdntutorials.com): Information on OpenDaylight, MD-SAL, SDN, Testing
+* [SDNHub](http://www.sdnhub.org): Tutorials on Openflow, OpenDaylight
+* [SDNTutorials](http://www.sdntutorials.com): Information on OpenDaylight, MD-SAL, SDN, Testing
 
 ---
 #### Conclusion
