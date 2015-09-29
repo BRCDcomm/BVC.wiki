@@ -23,10 +23,10 @@ Two alternatives presented themselves:
 | Build a better SAL | Take the existing APIs for the different plugins, and attempt to come up with an API abstraction that meets all of their needs |
 | Use models | Implement a _model_ layer within the SAL which has SDN applications dealing with software _models_ of network devices, rather than directly with the devices themselves. |
 
-The conclusion of the ODL designers was to create a new type of SAL, which would be based on SDN applications interacting with models, rather than directly with devices. As a result, there are now two different types of service abstraction, as shown below:
+The conclusion of the ODL designers was to create a new type of SAL, which would be based on SDN applications interacting with models, rather than directly with devices. As a result, historically, there were two different types of service abstraction, as shown below:
 
-* **AD-SAL:** API-Driven SAL, for communicating more directly with devices, using protocol(s) associated with the specific API.
-* **MD-SAL:** Model-Driven SAL, for communicating with model objects, which then have responsibility for communicating with devices in the manner which is most appropriate.
+* **AD-SAL:** API-Driven SAL, for communicating more directly with devices, using protocol(s) associated with the specific API. Now deprecated in OpenDaylight. 
+* **MD-SAL:** Model-Driven SAL, for communicating with model objects, which then have responsibility for communicating with devices in the manner which is most appropriate.  The chosen SAL for OpenDaylight.
 
 Consider the following figure:
 
@@ -73,7 +73,7 @@ In the figure, AD-SAL on the left has an SDN application communicating with anot
 
 With the MD-SAL example on the right however, each application is actually a _model_. And by definition, each model produces an API to which other application models can communicate. This produces an community of models, some of which can be both producers, and consumers, of the implemented services. This allows for organized distribution of responsibilities, and even layering of functionality.
 
-> As an example of this, the PathExplorer application of the Brocade SDN Controller is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
+> As an example of this, the Topology Manager application of the Brocade SDN Controller is layered on top of device and topology models inside the controller, so that responsibility for application functionality is shared among these modules.
 
 ##### Declarative versus Imperative
 
@@ -121,7 +121,7 @@ In the figure above, notice the references to YANG in the definition phase of yo
 
 MD-SAL uses YANG as the data modeling language of choice for your application. Thus you will use YANG to define the model or models which constitute your application. As mentioned above, YANG tools will compile your YANG model into the appropriate folders, files and build instructions that will be used in constructing and compiling your MD-SAL application.
 
-This wiki has a page on YANG for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page. Please consult those pages for further YANG information and instruction.
+This wiki has a [[page on YANG|YANG]] for your reference, and there are many YANG tutorials and even ODL YANG examples listed in that YANG page. Please consult those pages for further YANG information and instruction.
 
 ##### Provider Implementation
 
@@ -137,7 +137,7 @@ Some quick links to Maven Archetype information:
 | --- | --- |
 | [Maven Archetypes](http://maven.apache.org/guides/introduction/introduction-to-archetypes.html) | General discussion of Maven Archetypes |
 | [Maven Archetype - Generate](http://maven.apache.org/archetype/maven-archetype-plugin/generate-mojo.html) | Description of the specific Maven Archetype called "Generate" |
-| [MD-SAL Archetype](https://wiki.opendaylight.org/view/OpenDaylight_Toolkit:MD-SAL-Simple_Archetype) | OpenDaylight tutorial on creating an MD-SAL application using Maven's Generate Archetype. |
+| [MD-SAL Archetype](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Archetype_Tutorial) | OpenDaylight tutorial on creating an MD-SAL application using Maven's Generate Archetype. |
 
 To summarize the steps you will follow in order to create your application:
 
@@ -167,8 +167,6 @@ MD-SAL tutorials can be found in many places. Here are a few worth checking out:
 
 | Source | Link |
 | --- | --- |
-| ODL Toaster | [ODL toaster example](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Tutorial) |
-| ODL Toaster Step-by-Step| [Step-by-Step ODL toaster example](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Toaster_Step-By-Step) |
 | SDN Hub | [ODL tutorial with MD-SAL section](http://sdnhub.org/tutorials/opendaylight/)   Note: remember to head to the end of the tutorial for the MD-SAL information |
 | SDN Tutorials | [Many detailed MD-SAL code snippets](http://sdntutorials.com/category/md-sal/) |
 
