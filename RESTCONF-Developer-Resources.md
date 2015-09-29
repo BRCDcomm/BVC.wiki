@@ -20,6 +20,7 @@ Reference documentation for Brocade SDN Controller RESTCONF using Google Chrome 
 
 | BSC Ver. | POSTMAN Import URL             | Updated |
 |-------|--------------------------------|----------|
+| 2.0.1       | https://www.getpostman.com/collections/2cd16d2d263f48a42244 | 9/29/15 |
 | 1.3.0       | https://www.getpostman.com/collections/bb0e8011b6539f431149 | 5/20/15 |
 | 1.2.0       | https://www.getpostman.com/collections/278001617a4545942615 | 5/12/15 |
 | 1.1.1       | https://www.getpostman.com/collections/30ce3a322b46da54c3eb | 3/15/15 |
