@@ -37,7 +37,7 @@ We classify two types of SDN applications:
 
 **Why is this important?** Understanding whether your application is going to be reactive or proactive sets the groundwork for your entire SDN application design. But it also helps you to understand the environment in which your SDN application will be running:
 * _Programming Language_: If you are writing a reactive application, you will need to develop your application in the native language of the controller since you will be using native-language APIs and callback mechanisms. With the Brocade SDN Controller, that language will be Java. On the other hand, proactive applications often use RESTful APIs, which allows for development to be done in any language you choose - even scripting languages.
-* _Runtime Environment_: If you are writing a reactive application, you will be running inside the runtime environment of the controller. In our case that would be inside the Karaf OSGi container. Therefore your application will be co-resident on the same system as the controller. If you are writing a proactive application, you code can run anywhere you want - on a remote system, on the same system, in a different container, or in the same container.
+* _Runtime Environment_: If you are writing a reactive application, you will be running inside the runtime environment of the controller. In our case that would be inside the Karaf OSGi container. Therefore your application will be co-resident on the same system as the controller. If you are writing a proactive application, your code can run anywhere you want - on a remote system, on the same system, in a different container, or in the same container.
 
 > **Note:** Be aware that it is possible to develop SDN applications which have some reactive parts - subject to the constraints above - and some proactive parts. The distinctions above are provided to help developers to understand general SDN application types and the development restrictions placed on each.
 
@@ -89,8 +89,7 @@ Developing your application on an SDN controller will ultimately come down to th
 
 | Type of API | API |
 | --- | --- |
-| REST | [OpenDaylight REST API Reference](https://wiki.opendaylight.org/view/OpenDaylight_Controller:REST_Reference_and_Authentication) |
-| REST | Brocade SDN Controller RESTConf API Reference: http://_ip-address_/apidoc/explorer/index.html |
+| REST | [OpenDaylight RESTCONF API Explorer](https://wiki.opendaylight.org/view/OpenDaylight_Controller:MD-SAL:Restconf_API_Explorer) |
 | Java | OpenDaylight Java API Javadocs*
 
 > (*) Note that OpenDaylight Javadocs can be hard to pin down since all links point to the "latest build", which can sometimes fail.
